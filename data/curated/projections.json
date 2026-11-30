@@ -186,8 +186,8 @@
     "list": [
       {
         "id": "right",
-        "name": "PP-led government (with Vox support)",
-        "prior": 0.55,
+        "name": "PP-led government with Vox (won a majority on 29 Nov)",
+        "prior": 0.88,
         "price_adj": {
           "2027": 0.8,
           "2028": 0.3
@@ -197,12 +197,12 @@
           "2028": 0.5
         },
         "sales_adj": 4,
-        "rationale": "RDL 29/2026 is repealed or left to expire, tensioned-zone controls are rolled back, and landlord tax breaks and 48-hour squatter evictions bring investors back. Land reform and the 1M-homes pledge take years to add supply, so in the short run prices and rents keep rising and sales recover."
+        "rationale": "PP (132) and Vox (52) won 184 of 350 seats on 29 Nov, so this is now the base case. RDL 29/2026 is repealed or left to expire, tensioned-zone controls are rolled back, and landlord tax breaks and 48-hour squatter evictions bring investors back. Land reform and the 1M-homes pledge take years to add supply, so in the short run prices and rents keep rising and sales recover."
       },
       {
         "id": "left",
         "name": "PSOE-led government (continuity)",
-        "prior": 0.2,
+        "prior": 0.02,
         "price_adj": {
           "2027": -0.3,
           "2028": -0.3
@@ -212,12 +212,12 @@
           "2028": -1.0
         },
         "sales_adj": -2,
-        "rationale": "RDL 29/2026, ratified on 12 Nov, stays and regulation goes further: a state housing company, public housing above 6% of stock, the 2% rent-update cap to end-2027. Signed-contract rents are held down, but long-term rental supply keeps shifting to seasonal and for-sale use. Investor demand cools and price growth eases slightly."
+        "rationale": "Now very unlikely: PSOE won 116 seats and the left bloc cannot reach 176 without the PP or Vox. RDL 29/2026, ratified on 12 Nov, stays and regulation goes further: a state housing company, public housing above 6% of stock, the 2% rent-update cap to end-2027. Signed-contract rents are held down, but long-term rental supply keeps shifting to seasonal and for-sale use. Investor demand cools and price growth eases slightly."
       },
       {
         "id": "hung",
-        "name": "Hung parliament / repeat election",
-        "prior": 0.25,
+        "name": "PP–Vox talks fail / repeat election",
+        "prior": 0.1,
         "price_adj": {
           "2027": -0.8,
           "2028": 0.0
@@ -227,7 +227,7 @@
           "2028": 0.0
         },
         "sales_adj": -5,
-        "rationale": "Months of caretaker government leave the decrees in legal limbo. Uncertainty delays purchases and development starts, and sales fall further."
+        "rationale": "The right has a majority, but PP and Vox still have to agree coalition terms and ministries (Vox wants 'power ministries' such as Interior). If talks stall past the investiture deadlines, months of caretaker government leave the decrees in place but in legal limbo; uncertainty delays purchases and development starts, and sales fall further."
       }
     ],
     "macro": {

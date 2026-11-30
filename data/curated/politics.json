@@ -1,18 +1,47 @@
 {
   "_note": "Curated political tracker. Dates are as reported; where outlets disagree the item says so. Update as events occur.",
-  "updated": "2026-11-23",
+  "updated": "2026-11-30",
   "election": {
     "date": "2026-11-29",
     "label": "General election",
-    "campaign_start": "2026-11-13"
+    "campaign_start": "2026-11-13",
+    "result": {
+      "source": "https://theobjective.com/espana/politica/2026-11-29/resultados-elecciones-generales-espana-escanos-votos-29-n/",
+      "counted": "99.99%",
+      "turnout": 79.52,
+      "seats": {
+        "PP": 132,
+        "PSOE": 116,
+        "Vox": 52,
+        "ERC": 11,
+        "Frente Amplio": 10,
+        "EH Bildu": 7,
+        "Junts": 5,
+        "Adelante Andalucía": 4,
+        "Compromís": 3,
+        "BNG": 3,
+        "PNV": 3,
+        "CC": 2,
+        "UPN": 2
+      },
+      "share": {
+        "PP": 32.53,
+        "PSOE": 28.87,
+        "Vox": 16.1,
+        "Sumar": 5.07
+      },
+      "headline_num": "184",
+      "headline_label": "seats for PP + Vox<br>on 29 Nov (176 = majority)",
+      "_note": "The Objective results page at 99.99% counted. Sumar ran as Frente Amplio (FA). Election-night reports differ slightly: El Debate gave the PP 133 seats and PP+Vox+UPN 187; the final count gives 132 and 186."
+    }
   },
-  "headline": "RDL 29/2026, ratified on 12 Nov, keeps the 2% rent-update cap, the eviction moratorium to 2030 and 10% VAT on tourist lets from 1 Dec. RDL 28 (lease extensions) has lapsed. Housing opened the 19 Nov Sánchez–Feijóo debate, and Feijóo has pledged to abolish the Housing Ministry and repeal the 2023 Housing Law. Final polls before the 24 Nov publication ban mostly give PP and Vox a combined majority for the 29 Nov election, though 40dB shows the PSOE within a point of the PP.",
+  "headline": "The PP won the 29 Nov election with 132 seats and, with Vox's 52, has a 184-seat majority (176 needed), so a PP-led government that has pledged to repeal the 2023 Housing Law, scrap tensioned zones and abolish the Housing Ministry now looks likely. Until then RDL 29/2026 stays in force: the 2% rent-update cap, the eviction moratorium to 2030 and 10% VAT on tourist lets from 1 Dec. The new Cortes sit on 23 Dec; PP–Vox coalition terms are still being negotiated.",
   "decrees": [
     {
       "id": "RDL 29/2026 · main housing package",
       "status": "Ratified 12 Nov · in force",
       "level": "good",
-      "summary": "Ratified 35–34 (PSOE, Sumar, PNV, ERC, Bildu, Podemos for; PP, Vox, Junts against). It caps annual rent updates at 2% to end-2027, suspends evictions of vulnerable households to 2030, adds rules on seasonal and room rentals, and puts 10% VAT on tourist lets from 1 Dec. A new government could repeal it."
+      "summary": "Ratified 35–34 (PSOE, Sumar, PNV, ERC, Bildu, Podemos for; PP, Vox, Junts against). It caps annual rent updates at 2% to end-2027, suspends evictions of vulnerable households to 2030, adds rules on seasonal and room rentals, and puts 10% VAT on tourist lets from 1 Dec. The incoming PP–Vox majority has pledged to repeal the government's housing decrees, so it may not last."
     },
     {
       "id": "RDL 28/2026 · lease extensions",
@@ -22,9 +51,9 @@
     },
     {
       "id": "Ley 12/2023 · Housing Law",
-      "status": "In force",
-      "level": "good",
-      "summary": "Allows rent caps in tensioned zones (Catalonia first; others vary by region). The PP has pushed motions to repeal it, so a PP-led government could unwind the caps."
+      "status": "In force · repeal pledged",
+      "level": "warn",
+      "summary": "Allows rent caps in tensioned zones (Catalonia first; others vary by region). The PP, which won the 29 Nov election and has a majority with Vox, has pledged to repeal it and scrap tensioned zones and the rent index."
     }
   ],
   "timeline": [
@@ -195,21 +224,30 @@
       "title": "Tenants' unions back on the streets a week before the vote",
       "detail": "The tenants' unions joined European housing mobilisations on 20–22 Nov, with a housing bloc at a Madrid march on 21 Nov.",
       "url": "https://www.que.es/2026/11/21/sindicato-inquilinas-elecciones-29n/"
-    }
-  ],
-  "upcoming": [
-    {
-      "date": "2026-11-24",
-      "title": "Poll publication ban begins (five days before the vote)"
     },
     {
-      "date": "2026-11-28",
-      "title": "Day of reflection"
+      "date": "2026-11-26",
+      "cat": "election",
+      "title": "Closing pledges: one million homes vs 'national priority'",
+      "detail": "Feijóo repeated his pledge to build one million homes; Abascal announced 'national priority' for Spaniards in access to affordable housing.",
+      "url": "https://www.eldebate.com/economia/20261126/feijoo-insiste-creara-millon-viviendas-abascal-anuncia-prioridad-nacional-vivienda-asequible_485712.html"
     },
     {
       "date": "2026-11-29",
-      "title": "General election"
+      "cat": "election",
+      "title": "PP wins; PP and Vox have a majority",
+      "detail": "With 99.99% counted the PP has 132 seats (32.5%), the PSOE 116 (28.9%), Vox 52 (16.1%, +19) and Frente Amplio 10; turnout 79.5%. PP and Vox hold 184 of 350 seats (186 with UPN), above the 176 needed. Election-night tallies differed slightly (El Debate: PP 133).",
+      "url": "https://theobjective.com/espana/politica/2026-11-29/resultados-elecciones-generales-espana-escanos-votos-29-n/"
     },
+    {
+      "date": "2026-11-29",
+      "cat": "election",
+      "title": "Feijóo: 'we will not waste a single day'",
+      "detail": "In his victory speech Feijóo thanked Vox and promised to govern 'without fear, without excuses'. Coalition terms and Vox's ministries are still to be negotiated; Feijóo's housing plan is to cut regulation and taxes to spur construction.",
+      "url": "https://mymotherlode.com/news/europe/11351325/hard-bargaining-lies-ahead-for-spains-conservatives-and-far-right-after-they-toppled-sanchez.html"
+    }
+  ],
+  "upcoming": [
     {
       "date": "2026-12-01",
       "title": "10% VAT on tourist lets applies (RDL 29 ratified)"
@@ -219,12 +257,12 @@
       "title": "INE house price index, Q3 2026 (estimated date)"
     },
     {
-      "date": "2026-12-17",
-      "title": "Earliest likely date for the new Congress to sit (estimated)"
+      "date": "2026-12-23",
+      "title": "New Congress and Senate constituted (10:00), then investiture talks"
     }
   ],
   "polls": {
-    "_note": "Figures as reported by pollsters and aggregators; blank = not reported. Sumar runs as Frente Amplio in some polls. The CIS is an outlier with PSOE ahead. From 14 Nov, one row per pollster (its latest release before the 24 Nov ban), dated by fieldwork end and taken from Wikipedia's polling table. Sumar here means Frente Amplio. Hamalgama uses Vozpópuli's own figure (PP 31.8), where Wikipedia lists 32.2. NC Report uses Wikipedia's 32.3, where press summaries cite 31.9. The 40dB row is the 10–21 Nov aggregate.",
+    "_note": "Figures as reported by pollsters and aggregators; blank = not reported. Sumar runs as Frente Amplio in some polls. The CIS is an outlier with PSOE ahead. From 14 Nov, one row per pollster (its latest release before the 24 Nov ban), dated by fieldwork end and taken from Wikipedia's polling table. Sumar here means Frente Amplio. Hamalgama uses Vozpópuli's own figure (PP 31.8), where Wikipedia lists 32.2. NC Report uses Wikipedia's 32.3, where press summaries cite 31.9. The 40dB row is the 10–21 Nov aggregate. Polling ended with the 29 Nov election; the result (The Objective, 99.99% counted; Sumar = Frente Amplio) is shown as result_2026 and no further polls are added.",
     "result_2023": {
       "PP": 33.1,
       "PSOE": 31.7,
@@ -471,7 +509,13 @@
       "https://en.wikipedia.org/wiki/2026_Spanish_general_election",
       "https://www.poliwave.com/es/gen/polls",
       "https://mapaelectoral.es/encuestas/"
-    ]
+    ],
+    "result_2026": {
+      "PP": 32.53,
+      "PSOE": 28.87,
+      "Vox": 16.1,
+      "Sumar": 5.07
+    }
   },
   "parties": [
     {

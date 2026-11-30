@@ -118,7 +118,11 @@
     const ipv = last(D.ipv.ES.all_yoy);
     $("#heroYoy").textContent = pct(ipv.v, false);
     $("#politicsHeadline").textContent = P.headline;
-    $("#cdElection").textContent = Math.max(0, daysTo(P.election.date));
+    const ER = P.election.result;
+    if (ER && daysTo(P.election.date) < 0) {
+      $("#cdElection").textContent = ER.headline_num;
+      $("#cdElection").nextElementSibling.innerHTML = ER.headline_label;
+    } else $("#cdElection").textContent = Math.max(0, daysTo(P.election.date));
     const vote = P.upcoming.find((u) => /Diputación Permanente/.test(u.title));
     $("#cdVote").textContent = vote ? Math.max(0, daysTo(vote.date)) : "—";
 
@@ -1045,12 +1049,13 @@
     chart("pollChart").setOption(base({
       legend: { show: false },
       grid: { left: 8, right: 20, top: 10, bottom: 24, containLabel: true },
-      tooltip: { trigger: "item", confine: true, backgroundColor: c.surface, borderColor: c.axis, textStyle: { color: c.primary }, formatter: (p) => p.data.r ? `<b>${esc(p.data.p)}</b> ${nf1.format(p.data.value[0])}%<br>${esc(p.data.r.pollster)} · ${shortDate(p.data.r.date + "T12:00:00Z")}` : `${esc(p.data.p)}: ${nf1.format(p.data.value[0])}% in July 2023` },
+      tooltip: { trigger: "item", confine: true, backgroundColor: c.surface, borderColor: c.axis, textStyle: { color: c.primary }, formatter: (p) => p.data.res ? `<b>${esc(p.data.p)}</b> ${nf1.format(p.data.value[0])}%<br>Election result · 29 Nov 2026` : p.data.r ? `<b>${esc(p.data.p)}</b> ${nf1.format(p.data.value[0])}%<br>${esc(p.data.r.pollster)} · ${shortDate(p.data.r.date + "T12:00:00Z")}` : `${esc(p.data.p)}: ${nf1.format(p.data.value[0])}% in July 2023` },
       xAxis: axisY({ min: 0, max: 40, axisLabel: { color: c.muted, fontSize: 11, formatter: (v) => v + "%" } }),
       yAxis: { type: "category", data: parties.map((p) => { const a = avg(p); return `${p}${a ? `  avg ${nf1.format(a)}%` : ""}`; }), axisLine: { lineStyle: { color: c.axis } }, axisTick: { show: false }, axisLabel: { color: c.primary, fontWeight: 600, fontSize: 12 }, splitLine: { show: true, lineStyle: { color: c.grid } } },
       series: [
         { name: "2023 result", type: "scatter", symbol: "circle", symbolSize: 16, z: 1, data: parties.map((p, yi) => ({ value: [P.result_2023[p], yi], p, itemStyle: { color: "transparent", borderColor: c.muted, borderWidth: 2 } })) },
         { name: "Polls", type: "scatter", symbolSize: 11, z: 3, data: dots },
+        ...(P.result_2026 ? [{ name: "29 Nov result", type: "scatter", symbol: "diamond", symbolSize: 20, z: 4, data: parties.filter((p) => P.result_2026[p] != null).map((p) => ({ value: [P.result_2026[p], parties.indexOf(p)], p, res: true, itemStyle: { color: S(PARTY[p]), borderColor: c.primary, borderWidth: 2 } })) }] : []),
       ],
     }), true);
   }

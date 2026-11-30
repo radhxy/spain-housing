@@ -286,6 +286,17 @@
     "used": "curated"
   },
   {
+    "name": "General election results, 29 Nov 2026",
+    "publisher": "The Objective (Ministry of the Interior provisional count)",
+    "kind": "Political",
+    "metrics": "Congress seats, vote share and turnout by party (99.99% counted)",
+    "geo": "National",
+    "freq": "One-off",
+    "access": "Manual",
+    "url": "https://theobjective.com/espana/politica/2026-11-29/resultados-elecciones-generales-espana-escanos-votos-29-n/",
+    "used": "curated"
+  },
+  {
     "name": "Google News RSS (housing queries)",
     "publisher": "Google News",
     "kind": "News",
