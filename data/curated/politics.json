@@ -1,6 +1,6 @@
 {
   "_note": "Curated political tracker. Dates are as reported; where outlets disagree the item says so. Update as events occur.",
-  "updated": "2026-11-30",
+  "updated": "2026-12-07",
   "election": {
     "date": "2026-11-29",
     "label": "General election",
@@ -35,7 +35,7 @@
       "_note": "The Objective results page at 99.99% counted. Sumar ran as Frente Amplio (FA). Election-night reports differ slightly: El Debate gave the PP 133 seats and PP+Vox+UPN 187; the final count gives 132 and 186."
     }
   },
-  "headline": "The PP won the 29 Nov election with 132 seats and, with Vox's 52, has a 184-seat majority (176 needed), so a PP-led government that has pledged to repeal the 2023 Housing Law, scrap tensioned zones and abolish the Housing Ministry now looks likely. Until then RDL 29/2026 stays in force: the 2% rent-update cap, the eviction moratorium to 2030 and 10% VAT on tourist lets from 1 Dec. The new Cortes sit on 23 Dec; PP–Vox coalition terms are still being negotiated.",
+  "headline": "The PP won the 29 Nov election with 132 seats and, with Vox's 52, has a 184-seat majority (176 needed). Feijóo hopes to close a programme deal with Vox before the Cortes sit on 23 Dec, with his investiture likely in mid-January; Vox says it will back him either way. A PP-led government has pledged to repeal the 2023 Housing Law, scrap tensioned zones and abolish the Housing Ministry. Until then RDL 29/2026 stays in force: the 2% rent-update cap, the eviction moratorium to 2030 and 10% VAT on tourist lets since 1 Dec.",
   "decrees": [
     {
       "id": "RDL 29/2026 · main housing package",
@@ -245,20 +245,37 @@
       "title": "Feijóo: 'we will not waste a single day'",
       "detail": "In his victory speech Feijóo thanked Vox and promised to govern 'without fear, without excuses'. Coalition terms and Vox's ministries are still to be negotiated; Feijóo's housing plan is to cut regulation and taxes to spur construction.",
       "url": "https://mymotherlode.com/news/europe/11351325/hard-bargaining-lies-ahead-for-spains-conservatives-and-far-right-after-they-toppled-sanchez.html"
+    },
+    {
+      "date": "2026-12-02",
+      "cat": "market",
+      "title": "idealista: rents +6.0% y/y in November, to €15.2/m²",
+      "detail": "Asking rents rose 0.6% on the month and 0.5% on the quarter, and rose year on year in all 50 provinces. Aragón (+8.4%) led; Navarra (+0.1%) and Euskadi (+2.4%) rose least.",
+      "url": "https://www.que.es/2026/12/02/precio-alquiler-noviembre-espana/"
+    },
+    {
+      "date": "2026-12-03",
+      "cat": "market",
+      "title": "BBVA Research: prices +6.2% in 2027, +3.9% in 2028",
+      "detail": "Its December Situación España sees about 215,000 new households a year against about 145,000 completions in 2027–28, and says buying now takes almost seven years of household income. It says the incoming government will have to tackle affordability.",
+      "url": "https://www.elindependiente.com/economia/2026/12/03/bbva-research-avisa-a-feijoo-el-precio-de-la-vivienda-subira-otro-62-el-proximo-ano/"
+    },
+    {
+      "date": "2026-12-06",
+      "cat": "election",
+      "title": "PP and Vox aim for a programme deal before 23 Dec; investiture likely mid-January",
+      "detail": "Feijóo said he hopes to close a programmatic agreement before the Cortes sit on 23 Dec and will publish it in full, but called an investiture before 6 Jan 'very difficult'. Qué! reports, citing Vox sources, that Vox's 52 deputies will back Feijóo's investiture with or without a coalition deal. Housing terms have not been reported.",
+      "url": "https://www.que.es/2026/12/06/pacto-pp-vox-antes-23-d/"
     }
   ],
   "upcoming": [
     {
-      "date": "2026-12-01",
-      "title": "10% VAT on tourist lets applies (RDL 29 ratified)"
-    },
-    {
-      "date": "2026-12-04",
-      "title": "INE house price index, Q3 2026 (estimated date)"
-    },
-    {
       "date": "2026-12-23",
-      "title": "New Congress and Senate constituted (10:00), then investiture talks"
+      "title": "New Congress and Senate constituted (10:00); PP–Vox programme deal targeted by then"
+    },
+    {
+      "date": "2027-01-15",
+      "title": "Feijóo investiture vote (PP aims for mid-January; no date set yet)"
     }
   ],
   "polls": {

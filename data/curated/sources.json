@@ -297,6 +297,17 @@
     "used": "curated"
   },
   {
+    "name": "Government-formation coverage (PP–Vox talks)",
+    "publisher": "Qué!",
+    "kind": "Political",
+    "metrics": "Coalition negotiations, investiture timing",
+    "geo": "National",
+    "freq": "Ad hoc",
+    "access": "Manual",
+    "url": "https://www.que.es/2026/12/06/pacto-pp-vox-antes-23-d/",
+    "used": "curated"
+  },
+  {
     "name": "Google News RSS (housing queries)",
     "publisher": "Google News",
     "kind": "News",
