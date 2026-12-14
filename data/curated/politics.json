@@ -1,6 +1,6 @@
 {
   "_note": "Curated political tracker. Dates are as reported; where outlets disagree the item says so. Update as events occur.",
-  "updated": "2026-12-07",
+  "updated": "2026-12-14",
   "election": {
     "date": "2026-11-29",
     "label": "General election",
@@ -35,7 +35,7 @@
       "_note": "The Objective results page at 99.99% counted. Sumar ran as Frente Amplio (FA). Election-night reports differ slightly: El Debate gave the PP 133 seats and PP+Vox+UPN 187; the final count gives 132 and 186."
     }
   },
-  "headline": "The PP won the 29 Nov election with 132 seats and, with Vox's 52, has a 184-seat majority (176 needed). Feijóo hopes to close a programme deal with Vox before the Cortes sit on 23 Dec, with his investiture likely in mid-January; Vox says it will back him either way. A PP-led government has pledged to repeal the 2023 Housing Law, scrap tensioned zones and abolish the Housing Ministry. Until then RDL 29/2026 stays in force: the 2% rent-update cap, the eviction moratorium to 2030 and 10% VAT on tourist lets since 1 Dec.",
+  "headline": "The PP won the 29 Nov election with 132 seats and, with Vox's 52, has a 184-seat majority (176 needed). PP–Vox programme talks are under way, with Feijóo aiming to close a deal before the Cortes sit on 23 Dec; Vox said on 13 Dec there is still 'a long way to go', and no investiture date is set (mid-January is likely). Feijóo has put repeal of the 2023 Housing Law among his first measures and has pledged to scrap tensioned zones and abolish the Housing Ministry. Until then RDL 29/2026 stays in force: the 2% rent-update cap, the eviction moratorium to 2030 and 10% VAT on tourist lets since 1 Dec.",
   "decrees": [
     {
       "id": "RDL 29/2026 · main housing package",
@@ -266,6 +266,20 @@
       "title": "PP and Vox aim for a programme deal before 23 Dec; investiture likely mid-January",
       "detail": "Feijóo said he hopes to close a programmatic agreement before the Cortes sit on 23 Dec and will publish it in full, but called an investiture before 6 Jan 'very difficult'. Qué! reports, citing Vox sources, that Vox's 52 deputies will back Feijóo's investiture with or without a coalition deal. Housing terms have not been reported.",
       "url": "https://www.que.es/2026/12/06/pacto-pp-vox-antes-23-d/"
+    },
+    {
+      "date": "2026-12-07",
+      "cat": "election",
+      "title": "Feijóo puts repeal of the Housing Law among his first measures",
+      "detail": "Qué! reports that repealing the state Housing Law heads Feijóo's plan for his first days, alongside an audit of public accounts; regions with rent caps would have to legislate their own or let them lapse. EU Commissioner Magnus Brunner said a five-year residency requirement to buy protected housing, linked to Vox's 'national priority' demand, conflicts with EU law.",
+      "url": "https://www.que.es/2026/12/07/feijoo-derogar-ley-vivienda/"
+    },
+    {
+      "date": "2026-12-13",
+      "cat": "election",
+      "title": "Vox: talks with PP advancing but 'a long way to go'",
+      "detail": "Vox negotiator Ainhoa García said the programme talks are going well but there is 'mucho camino por recorrer'; policy comes first and Vox's role in government later. No investiture date has been set, and housing is one of the areas still to be made concrete.",
+      "url": "https://www.moncloa.com/2026/12/13/acuerdo-pp-vox-investidura-feijoo-3486518"
     }
   ],
   "upcoming": [
