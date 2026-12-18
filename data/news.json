@@ -1,8 +1,264 @@
 {
- "fetched": "2026-12-17T13:08Z",
+ "fetched": "2026-12-18T12:48Z",
  "items": [
   {
-   "title": "Claves del borrador de la Ley de Vivienda Asequible de la UE",
+   "title": "Azcón anuncia 600 euros al mes para los propietarios que cedan su piso a alquiler social y una ley antiokupación",
+   "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNQXlqNnpKdWpMWVl0eDJPOXpZell2aUVzanYyS3FpWHlWck9obGhoVFQtcldBeTJRMEdDTXZndlZiZ2dKWlJIYUFVZmZuODFvMGFwaTRKeElDWi1OZ1hERnJCeXZmWGpfTXVhTWhPR1hzQy1tbC1kUFd5SDlSYXktVEV3Xy1KMmU2aTRMZDRKX0VjOXRtT01BOS1Belo5dkRhQ1dKbmNqQURuOUdScWI2X243b01GSlFJMGloNA?oc=5",
+   "outlet": "Hoy Aragón",
+   "lang": "es",
+   "date": "2026-12-18T12:41Z",
+   "topic": "policy"
+  },
+  {
+   "title": "El problema de la vivienda en España y la generación que no consigue independizarse, en \"3x3N\", el videopodcast de Antena 3 Noticias",
+   "url": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxPSnl6NGVaeGpQV1ZjMWI5QUN5b29uVlNRWmIwM2NBUW1CY1hFZmJpRTlfSHRNOWxkZDc3MGhQLW8tQnBDWXNTRUNRZWxZd3drakFJSTZjMkZYNGcybkNUcGh1ckNuVDhjd3M1ZmRXQjJrUjIyTDNxUnRXZFI5d29KZ09GemFZSm50R2ZnUUppWFVJbG5ycENhZ2NRSFRCZWZjdm9RMVBKMC1OSm1LcThITDNyRmF3WF9WWVp3clFWSVN1TEVmbERfMjd5ejUyTFRTcVN5bG5hNzBiQmtWUVAwWVpmelFhNUpQZFpHRlB0Ynhkb1YxX21OWUQxbkNhbkxpQzFKRUxJYTcxZEnSAYsCQVVfeXFMTVhaNVpfc3diOUtXZWo5TllGaDNOQmJHZmVZUVppR0hWRk1FM2VnVEZ4QklHaXd0TVRTcndHd1ptZjdmTWZydG5wcC1JV2Q5LVVfVERkbTAxN0V2RjBNSGlRdlFmeFk2YnZudS1RWXpjdHl6VjFQUmlTYWZsRjAwdm9aYnk5N29fMlg1TmNuODAxWGlyRGpaZ3hwZ1NqYUx0dEc1MU44NEJnNzFhM1RURjUxTUhXQ0dTRmZDYllDM0dsNUtCc0hOQVhKemdyVDJTekpuaGNfQmllMFQ3ZG1SM3pCdDlhLUEyMXQ0QlVYRF91ZXZ1TEZoV1VUVFpHYW90V3ZWUlN2Zk1zbWlR?oc=5",
+   "outlet": "Antena 3 Noticias",
+   "lang": "es",
+   "date": "2026-12-18T12:09Z",
+   "topic": "other"
+  },
+  {
+   "title": "Los propietarios de vivienda de la bolsa de alquiler social de Aragón recibirán 600 euros mensuales",
+   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNRks5VTNCTlg3NzJZZDByMGdWZU85ODVOaWJpVG5ld295aFZya1dSTTNuU2hEY2ZWMHRfNlFDRmZKZWxrQXowSHFWUEVEd1V4QmgtZnZOOGFwLVhSSmc0ZkUxNTU4UkxDM3dacFUxcGVLZ1VsQjVmd1VZaGVEQVlTYUJqR3llTXprTzVCTWNDZFFoQWhFY2JrQ1FaWWNaU0pRTE5vSmxCaE13Y0lRV0h4V3NR0gG3AUFVX3lxTFBrbHh3UjRLckdmeVg3NWxMMzQzRU5KNjhZRWUwNmdhV0dkVHdob2FRbUNIeTNSVk9PdHo1dlN4MmpJNDk5WVp2LVlyc25QMnJkdDlOdldXemo4anByOTFpRmFZVGFtRi1ySmt2eXZkblhkcGRScTNRZmUxTWxDYV9LRUdhSG9BT0xRa0YwTUZfSnJaalE0UFBmNGYtRUR2blE1c0VMVElueTk3UDJfVjZrTVpuR0Y0cw?oc=5",
+   "outlet": "El Periódico de Aragón",
+   "lang": "es",
+   "date": "2026-12-18T11:32Z",
+   "topic": "rent"
+  },
+  {
+   "title": "Spain and Europe’s Far-Right Tide",
+   "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5MZFQzNnpNbWJCNVhTdE83c2VxQ2NCZHBjbUZ2WEwxUDRadlY5dEZqcGs0MGNlWWU4YjBOYVVpYUVYVzZ2SF9mbmpiM0loSy1pZDRBOGdfZlJEZTlDMjFr0gFkQVVfeXFMTkpMRVFiSjkzU3NTVUoxNjl6UENiM1poS0FuLXdKZFZKeFp0clhiYjhCZm5rUHBmaFoxZllJMTIzRm1LOGJZMGVHZVdydVBTbzBTZVFrci1oRGJqMHd3LXA2OWNhbA?oc=5",
+   "outlet": "Global Issues.org",
+   "lang": "en",
+   "date": "2026-12-18T10:32Z",
+   "topic": "other"
+  },
+  {
+   "title": "El precio de la vivienda en Balears subirá entre un 5% y un 8% en 2027, según Tecnitasa",
+   "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOdEg0MUZNTy04RzN1RWlFRU11N2lfcHVqMi1Qb1NFWmdqTHNvWlFuWVNFM1RBcXk3RGpvaDRUT2NUMmRobm52QWxxWkhLZzhabEFPTHhiNTAwbjF6dmpZV1JUQlFub05UdVVBUkJ0c3ZreWUzTzM5QlhyZWhXbGtMbnNoQXpWX0RVcnp4UW5vV2Y0Q2x4UV9UXzh1bW9xNVczMG9IVUN1MzVaMVpBenQwa2JidFotTzRad210aTZGVWlTZEVPQ2plTkN1RGxfa2RkTF93cG9sR1lTc1E?oc=5",
+   "outlet": "Noudiari.es",
+   "lang": "es",
+   "date": "2026-12-18T09:46Z",
+   "topic": "prices"
+  },
+  {
+   "title": "El PSOE de Segovia lleva al Comité Provincial una resolución para garantizar el acceso a la vivienda digna y asequible en toda la provincia",
+   "url": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxNbzFJUm93NnE3THVOaEloQzBNWHJOV25qRzBZbTRIZFNCbzFCSDdweV9OWGJaQXp2WmFYSF9TWVJmNkh5aER2T2JleS1QSG5DdHpjVUttQl9Ic3FfRXQ2OTlkY2h5UVZYMl9XWWxnSmJmaXdabWZNSE9HVFZSbm01MnBzLTVZSjF2dW5nWlIwLXFlWjdRZGM0OG16MEJyRW56RnNQREs5REpCaHk5VjYtQnJLYkIxRWJNclhHU1YwOGFIUUUySE80bnVmb1B3LW1LdlVQVWlwU1BSeG02WGowZW1BWTZ2VnBqS29Sa2ctODZ3T3JVNjBEbFJtUQ?oc=5",
+   "outlet": "PSOE Segovia",
+   "lang": "es",
+   "date": "2026-12-18T09:44Z",
+   "topic": "election"
+  },
+  {
+   "title": "Grupo Tecnitasa prevé que el precio de la vivienda en Málaga crezca en torno al 3% en 2027",
+   "url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxPVE5TdnVvdHEwWFhJOEtkREJqbGtmM3VDdE1zQlpBYl85MWZoV1dDZDB4bkY5N2FGX1lac0xiUzdXYS1ldXZUdU5FeGF6STg3T2Q4TnZORTdVRW9IUlVFYW9fYzdkNEpUSzNLYi1yS0lHR2dqX0xqVWgxdl9CNG42cnAxa3IzWnpDY25UVFdaMTF2blZCLWpVTWRuOThQelNxOG4xdkFjcDVobnFHQjd3NWpNTU9uSUg3Q01YWTZuTnVGZ0hCVTBKaWk4djJTMUt4clhBVHByemxLN0ktSXFmRS1sZTE2OUh3dGFyM1NEYXhTQmVseFBDVg?oc=5",
+   "outlet": "Onda Cero",
+   "lang": "es",
+   "date": "2026-12-18T09:41Z",
+   "topic": "prices"
+  },
+  {
+   "title": "Llorca nombra a Elena Bastidas consellera de Vivienda, Empleo, Juventud e Igualdad",
+   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQMnZDZVJIaGJVMURiODA4NXdfQ2U4V0JDV1dtZHgycTQzYlVuTGd0OG1iazR1azFOWDVpNjJLYXE4Rkh2QzNzc25WYndOOVl4eG5XNm5FM05pSFpPSFpiaEt5RmZzYTgtd2htLWNLdHFOanFZdWRzZGtJR1o5bVJMak9hS0ZXZWN5VnNvS0Y4MWRWYVFzVDYyMFU5U2JuazRDcEk3VE1sZkE2QzUzdDZmOWVtZGVnV3BD0gG-AUFVX3lxTE1lSllOYkRuemlYcGdBQmI5OVY1Z2V5bFdYNkp0OTNCNjluSk13NHdZdjJHaUlYeVlNNlpQQkdMSW1uWkgtTXRIQWtQS0dwWTNPLUJwZTd3VWhCWE5QMGR4OEZ4T1lpSkY5bmJWSkNEMloxZHBvQThLbS1jemI0R1NoOTY1d1BIQ3JUdzZPUWM1V3l1ODJKYnpXQ2JFNGpKU2pBTVZxYkEwVmdrdkM5ckV3SFY1b0NvR2hVM01ESUE?oc=5",
+   "outlet": "Demócrata",
+   "lang": "es",
+   "date": "2026-12-18T09:34Z",
+   "topic": "other"
+  },
+  {
+   "title": "Llorca incorpora a Elena Bastidas como consellera de Vivienda, Empleo, Juventud e Igualdad tras la marcha de Camarero",
+   "url": "https://news.google.com/rss/articles/CBMigwJBVV95cUxNNDcwTURVUFFSdFVNTXpyZzBKbkp4empnTmMzZWpDSEQ3SWh6TEJFWmdvSzJBUVcwdUhRMnoxamxmZ1htNkl6clhuV2lER2paMUs0Z2pZb3NPZlEwZ2psbWg1NWdmWFdQOVlaRzF1U3AxRHJqV1NubXROSkJoMUJUT3ZjcFo4LVF3YnBtMHV2dE5KNndOREplb3A5QjVfVFpWQTU1cHpiaGlQMTRxNUNiQVNqSzhwZHZib1l3WGg1QVBNU2NoM3hRbzAxN1QzRWN5WnJyVzRBSDJqbEpFeHFycjJrRDFTSE1GYndFWWlUUlBwcFNEQnVoSFpvaHZzR0swb2dz?oc=5",
+   "outlet": "Ultima Hora",
+   "lang": "es",
+   "date": "2026-12-18T09:31Z",
+   "topic": "other"
+  },
+  {
+   "title": "La Junta General publica la Ley de Vivienda de Asturias tras su aprobación definitiva",
+   "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNdEV5UUxuSk9WeEg3S2VrN29hRmxjakowSWF3Q2xGQjdoenRQN0kxOGFfNlJmT0JrZHphbnNSY0dKZmpnNXA3TGVCaDcwdzlia091V1ZYR2h0b1hvcDlQak9TZ1drYUd1N3daVDBYWF9ia0QyeHJmS2I0MFdqdmRPci0wdi1tUTNaNlF6MXFwbWVKZXduUkJMZEQxTTgycVd5Q2tmcnNza1ByclBUWnZJNkR4X0NjWXpUV095TWtiSlJRNUZNU1HSAcsBQVVfeXFMT0RFZThfcU5zZ2lnN3NmeXBWSmRUVXNrd2x3R3U1QUNUdzl6Q1NIRlJaZjJXWUczYm9JamstNVRjaUhJZ21rUURtVEhjZVJTRFZpcW9jZEV0eVlVek40MXVINEpaNTBjQ0NHdS14emR1Q3FrTGxQNnVzaGVNMUVGbDNfMm9DbkVXT0NtSEo3OHIzU1Z4Vm85cjBFcFNDaTVfVFh4RlNxUjRrY2duWm5qUDdSdmZiUnhORjVuakFuSVlIZ3N2ZWM2UGlXWjg?oc=5",
+   "outlet": "Demócrata",
+   "lang": "es",
+   "date": "2026-12-18T08:50Z",
+   "topic": "policy"
+  },
+  {
+   "title": "Las hipotecas sobre viviendas caen un 19,6% en octubre y frenan dos meses de subidas",
+   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPLWFuOGJQaHd2RnlBRnVBNUo4d0ZmdnFxb1lFLU9IYlIzZ09IaEJ1aWZlRGJaTlAwS2NvRTFMb0VzYl9QLWhLeHBjRjloZzM3NV9vYzVicnJVMmVndUczNEpHcGhOYXp0blVIeG9QNEdvVjRta3NxQTRHTUw4eHZrNThkNXhNaFBkY25HVFRXbk5zalVILVhhVTBvWHhWYTZOQzJkWlFHTDZzbEVGZng4cUMtMXktYXNNRFHSAb8BQVVfeXFMTURraFZ1YmU1emZpSGxwd196MkZCcGJFUVFGTkdhMHV6X3UyS1RhejRJUGl3RXdmZ1J5VGlEbm5SRUswODFHVDltUk5XS0pSNzZMcDI4dWpRQ0p0aGt6REhNdDJfQmN1eUt6X3RNRmh6WGN4UUtQR3kyNlBCLWtaWWsxMFpvNnk5MXRsd1JONGlKNUhzVmhRQXRfS3Q1SVYtRWxVb0NXZUVsajhsUlN3UndRMm9ZazNZSXlmLWhNN2M?oc=5",
+   "outlet": "Demócrata",
+   "lang": "es",
+   "date": "2026-12-18T08:04Z",
+   "topic": "prices"
+  },
+  {
+   "title": "Precio de la vivienda en 2026: ranking por comunidades",
+   "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOQ0Z6Slo2UkRuY0REQUdvSUQ3SmQ4cUVaMVpDQU5NY1h2UjNCeWxfWGx2c21vbDh0Ul9uNnlzcTZwRHctdVFnaDRFNC1lRmtwWTY0Y2RGMFB3M2NjOU5PSW5ETnFkLUl1dWNMQnA0VXNNcEJJWDVneG5QUkxOdi11eVRvelpGT3phS0xn?oc=5",
+   "outlet": "Fotocasa.es",
+   "lang": "es",
+   "date": "2026-12-18T07:00Z",
+   "topic": "prices"
+  },
+  {
+   "title": "Jaume Horrach, experto en inversión inmobiliaria, sobre el precio de la vivienda: “La solución es que el const",
+   "url": "https://news.google.com/rss/articles/CBMikwJBVV95cUxQNk8yLURvTGRoaHduMnZlRHpId2JPR1EwWW5hU2xCaUU5bEtPclp5akYxbHgzM2prZEVkbmJZRlVkUE02ZzJDRl92ZFZGVExraVhvMjg3SmNHeDR3d1BZNkNGbmIzeTZWVXQ4dXVIcS11cUQyOFBnV01mUllUNXZ2WC01ZldwMk5PYlpZSVpjaEJpQWVfRzZXQ19oTDY5RmZPMEFHbnpTeVJLMENpd2IxNXFOeWdFbXo1M1lOTTVSNm9TSm9uS08yWHVBU1RiTGhOeWlVU0VQWm1WeFl1T3VWajUwRmtsdjRJeGl4NVk2VGFXN2M0ZjlKX2NtMlpFVWt3cUd2UUdmeUMwajF1YV9oa3A1RdIBpwJBVV95cUxOZGhxNE1pS2FpNkFyMFZiblcwOTlHRktNZEhMaUtDdjVheGQtMlUwNTRrOUdxNnAwc2F4MzVpXy0zdDVUYXVFVno5WXZrVVVvQVdHUUV6SnRjeHJJUEVYNGRYRFNmcW5aUUdlazRjdDI0TFJaNDVMR0RRbXhGcjBmbnJPWW01bWxfUTdIUGtHemlTck1DdmJ3S3RUN0xfSnNDRy1oWTl5emFVT2xvSEV3dG9BSjFXQ202MmVpNWZzb1cwTmZBV1FkbjBrN2hvcnJJWVAzMlY0MWUxNGhEZ3RkczQ2RThwYU1lVEZBcTFubkh2dmNnMTJPRkIwc3otZHpMNTh4bDNoTjEwM3ZCd1dTSnlmVEtPaVBsTUp1VXN2dEE2X0x2RWRV?oc=5",
+   "outlet": "Diario AS",
+   "lang": "es",
+   "date": "2026-12-18T06:21Z",
+   "topic": "prices"
+  },
+  {
+   "title": "2026: The year Gen Z took its anger from screens to streets",
+   "url": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxQRk9ZdG01VHBIbklaS1NDVk54MDVUd3BtQ2pvRUxFaTg1bjl2c1BISjBNajdFYnVlMHliVFlBVjZ6NzI3U0g1Q2dNQ1JpNUxrQVBQUDNOZ2h0T1BnWDJiWXhIQjRXTjJlZ3NoaW1UbFd6V1FzM3M5WjRUcjROazdpS0JYTW1CWWhfX1NNVlNuUFB2VXFIQ1JROWQwN2lBYTFnNzBmbzZvZDF4TUpudVJnblFnZnE5enRkTlBzZzFrQl9aaTNmWDBRaHdoWENFSW1aZTM1dEh5M2dwM0I1Z3FsUVA0clBobEpZcnU5WVFadGpuUUpEYWNQaVVid0bSAYICQVVfeXFMT2RKd2VaVkFRREUxblQ0VXYzM2xiTVkzM0tBRWtzd2ktYVllS2hnczFKbHNhUnhRZFhCRjgyYWl4Z0dudTMzSEdqWXV2YUJSUUVfWE13M2xNSDl6VG1fLVZZc1psei02dXJwMVJQT2VwSWxXYzh1NEVNZ0JkQi11R056WXVsSGxpN1hYX29vNnlsVUhKdnRBLW9feF92SU1JYk9TNVNIbm9mRjFDOXo1UmEtblV0b0I2WnhhODNUSmtRampxNmFsT3FWVldqRi1HNWhqVTgyWkxzLTFuZ0V1d1NLSkN6ekpnQ2RyN1dBYjRONTZjOGdxWVdsdlNDYzhNLUFB?oc=5",
+   "outlet": "The Economic Times",
+   "lang": "en",
+   "date": "2026-12-18T06:20Z",
+   "topic": "other"
+  },
+  {
+   "title": "Cataluña chocará con el Constitucional si mantiene los topes al alquiler sin Ley de Vivienda",
+   "url": "https://news.google.com/rss/articles/CBMigAJBVV95cUxOYlZtcUFPcW5vd2hwZ3dVYVRWVjF3ZTFCc3hKcEpTZDFOY0N3V0NkWXQzenowSlFnLXEwYVNscmhwRmthX0oxemxjbmdYV2pLX3l5SXdVZ0UwUzNCN3BEeHBSMXR3emZYSXhqV09EcXhEZVllaEVBMzZYM3ZnOFNMTHlqd0wyR3NWR1YxbnZpbXNid01NRkhDQmdJbXpVOWpSQW9RQ3NPNUJzX19iX0EwUmd0WmwxMFc1UGU3bm5nbURySy1Yb3BOejdVbnlBRmk5QWtSS3dsT0E0dnp0emxGY2tDd2J4ZmwzaVJ4LUpSR0lKOFFhZTYwRVZJdTdUU0Vz0gHrAUFVX3lxTE9ncEF3eXk3UmFvR0l3SzctbWdMeGpvUkxNb0hMVzQ1ZE5HRUVLTmZmT1hnZkg1UlZ5ZTdtRWRGdVM4TUJJTVBXbjNLaGp5eWwxTW1EWHZCSE5lOHBrZ29KMlYyUHdLTXJYSUhqTmZ1eVRzTjBNMll6bUY1eHk4dGhFT2xCdEVPUTd4RThrS05sdzFDYXJ3ZzFqc3hIT0xtdDRMNk9pX1NnTi1wdGl4WFJBZFhmQWR0V1FFVHMyOVVaMXA0eWN0MHNaM0FzcWVxY3lBYW1rMmNWalNzRzNZQUNRVzl2S3ZLVktqdDA?oc=5",
+   "outlet": "El Economista",
+   "lang": "es",
+   "date": "2026-12-18T05:00Z",
+   "topic": "policy"
+  },
+  {
+   "title": "Resultados Elecciones Generales 2026 en Las Casas del Conde | 29N",
+   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPSFh1TXV0YVJ2NWZabmdOdE5QVV91QktHa3VVSWQ1cXRkeGJsOGtXTHZJazNhZ0phR25lYTRfX015Z2p3azRTQWlrYjROaWo4QUtjaUlkUDZFa3FUSGpHRFpEajJjSjhfLTh3SldDMXh2NEdtUk9SQTJMU0JiM3BLZ2FDV3NFYzFNRjFfWFpMNlFMRFF4ZDhjVjBicUlIcjRkck5ibDJCUUppWDM4eFhsUQ?oc=5",
+   "outlet": "Las Provincias",
+   "lang": "es",
+   "date": "2026-12-18T03:13Z",
+   "topic": "election"
+  },
+  {
+   "title": "Resultados Elecciones Generales 2026 en Casas del Puerto | 29N",
+   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOYjg0cWMxVlNnVC1VWVVhZVR0VXd4RG85ckFsd1hWc21HMnFzcFE1aFVEOFlobnJtQnVSay1kdU9kVmVVdE5sMmFaREw2WHgyU252MDhianltMVhQTGhxYjlwMzB1WFBqS2dqendBdzB1MXVpNWd6RHB6TDlLLWt4bkV0WHVKTlBCU084eWJPSGZDdGZQZ3BBNFFYUkVlNVRqQllxYi1EOA?oc=5",
+   "outlet": "Las Provincias",
+   "lang": "es",
+   "date": "2026-12-18T00:08Z",
+   "topic": "election"
+  },
+  {
+   "title": "Ley de Rentas Justas podría elevar el precio del alquiler: ADI",
+   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQYXEzTngwdDdqYWJuTElDVmp6dU5Ja2l1TUljaVFpYm1EUi1BVTU3YVRYVkhqcFlIdFp3dzZhVXFDRVhPMzI3Mm5adU0tLWhGRFhqQlRneU9wbW8wWG1QWm1YYWxnWnNidF83N1RHME5oY0NfLXBkdHo3WXBvMDVEd05VSGg2N0pNbHF0empCQUJ0V1EzUE5vcGlkZkd4QQ?oc=5",
+   "outlet": "Centro Urbano",
+   "lang": "es",
+   "date": "2026-12-17T22:58Z",
+   "topic": "policy"
+  },
+  {
+   "title": "¿Qué cambia con la Ley de Rentas en CDMX?; límites al aumento, conciliación gratuita y protocolos ante desalojos",
+   "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxOQ0o3eTFDY180WHRha2QwSHpSd18xWEVHUE45b294NlZoZ0s1T0pteE5pNVB1cWliVk9yUjVXZUFBQ0djaFJFaFNKWWtEbUFVQmdsTDZXMHdvTDhnMndGaHllLTZiVGNuVTlmY25YNHlPdXF2NlFIcko0LTB3RkhMSzFIMkJaVTZfRzhyaVVZbWU1TW1sbXczbWZtUkp1RjJwbUt4UHJ6NDdKZWZsZFF5eVdTQ0lmZEJIX3hjdERmeUVIUzF1cmYxbTFrUlp5dHNNWENDWkVRd1JDVUpPdkhrdHc4a1FkUQ?oc=5",
+   "outlet": "El Universal",
+   "lang": "es",
+   "date": "2026-12-17T22:56Z",
+   "topic": "policy"
+  },
+  {
+   "title": "Resultados Elecciones Generales 2026 en Santa Bárbara de Casa | 29N",
+   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNMHNmTmcyMUV4clRDeGZ6MXdxcmttdWs0Y3A0aUh2VUQ5YVRXUmRyM0UzRlhTbHRjTmE1SnVMSzZCRG5aSmZKNzZWdjhLYjJSamRadEtDaGg1TURMRGJWRXl1VTdUVUprMUpJV1ZCc09vNEl5SnNHWk5DSDY2T1E0X0lPZkMwbF9JV3oybkdkN0xIQ3hoQ0FtNzYzUXMydkZUT2lRWjNwVQ?oc=5",
+   "outlet": "Las Provincias",
+   "lang": "es",
+   "date": "2026-12-17T22:06Z",
+   "topic": "election"
+  },
+  {
+   "title": "La vivienda no es una mercancía: Ley de Rentas Justas cuestiona los privilegios de la propiedad privada",
+   "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQUXBIQmJVSGtRdllTLVMwV1p5d1ZUb3RxeHdDVlUyUHd0cUN5bzVaX1ppc21yY2FzcS16WUwzS0NIb3o1RmpxY3hnS1NzMzU0LUxITTlVYngtRmxIaHVUOGJlMFlYZHpxbE8xNDBBZXdHLVFmdUk0T1JIdkpydktBSFRISVE3akc3MnhYdV82ZjdZaDRuc1p2SVl1QWtpaDVKbXU0MkxJRnZoLXRMazlObGdndlNtUVNKb2FPeXdtWk1DRG9IV1l6MHE2TQ?oc=5",
+   "outlet": "Ahora Mx",
+   "lang": "es",
+   "date": "2026-12-17T20:54Z",
+   "topic": "policy"
+  },
+  {
+   "title": "Resultados Elecciones Generales 2026 en Casas de Guijarro | 29N",
+   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOcFVZYmc2QkxFV2V1TFd3ZDZjTkViRnFaVjVqX2pMa0NWdm1WLXc5NVlGUHgwYXdPTE43YXZVRlFQX1Y4cHoxdjhaX2NqNldUZTlOUWJWZ0pScHJnbkx5SUtGSm95ZWIxSlFhOGVsMkNUM2hlQVlKQm9EMzhVQUEwNHlGZHBCOTNhUmJIMWF6RUQyd2NVWW5FbklJeUxDQzdKYS1XMDFUOXFoS3J3T2c?oc=5",
+   "outlet": "Las Provincias",
+   "lang": "es",
+   "date": "2026-12-17T20:24Z",
+   "topic": "election"
+  },
+  {
+   "title": "La Ley de Arrendamientos Urbanos cambia y prohíbe a los caseros exigir a sus inquilinos el pago del IBI de la vivienda alquilada",
+   "url": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxPZHdma2lLNnJ5Q05Pb2NSR196VENhX2JyVGl4TTlPRExWaWVpOVNWUUt1SVFUYmctWW9hY3l3TFRhZmt5XzlWRkYyZWluZlZpSDI5cDFjUFNBWDBPMHlpbVp2cC1Nel9Dd09rZEQ0WFc3N1dhMzByNmxGQmJfWmptU2dscGN6dGgtVGVTZzlMa2xEN3A4UTlLZXdjNTJkd09Ka3gwUGJ3SWltSnVrQWQxRkNmSXZudDM1cDMySTlhTUVtancxdVRzUzVLX0FjZEYteFFqblIwVE9VajNkcGs5Wjd0NU4xZmhUYTRlMnBlalE5bm1tM2hYT0xBM0xWUdIBgwJBVV95cUxPOERmYWNDVFNmdG1mSVZsV1Z6akN1TXlieElUV2tkOFc5Um5yVFRrdjJheWlDbFAzOGVxM0tqU0NLVEJZQ2ZHU1BMaDMxYndzQlM0VVZtV1hjbWk3SkRxZUhyNE9mY0t1Z2pLZnp0SDF0bUd4UzFxMmJ3T3dUZWVSX0ZheTUySm9POFRLem1kUTRsdUpodERuZGl4cTFaUVY0bDlBSkppTXJodHZHeWF3Z1ZtVlg5aTlDTnBtQXk4VjBrRjlJSFdYa2VNbmlfVnBNTndzbDNIOEdZRUZuVElaQnptb2dKellFdjhQZGltZ255bHVfWnhGWm04M09XUHpOWXpv?oc=5",
+   "outlet": "Noticias Trabajo",
+   "lang": "es",
+   "date": "2026-12-17T19:27Z",
+   "topic": "policy"
+  },
+  {
+   "title": "Ley de Rentas Justas agravaría mercado informal",
+   "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPdmJvenZEdURZYWVEX01PM0RIa0dEd2FVMndxU1FBTkZHWmN4SmV4RVBxTGM4Vy1JaXBDelNmSEVQWmxvVWh4MGJXVnJPYzZFSmdBT1ZBaTN0cWdpUEcwd1o0eGFGdGJoYnFUQkpNLXlqdjBwOC1TbTdmRy11Z0syWHFCTDJER3BYTlFFbldJME9zck1WNGRxTER5N3ZBTmZKOXFrVEVYOVg1SkI4aUN5ZnM5M2xfMTlJQXFV?oc=5",
+   "outlet": "MVS Noticias",
+   "lang": "es",
+   "date": "2026-12-17T19:03Z",
+   "topic": "policy"
+  },
+  {
+   "title": "Ley de Vivienda Vacacional Canarias: el fracaso que indigna",
+   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1rMUNfaEp0T0ZwaVM0WFlwNUMxbkJEUDJESFlER3pXT1k3QnltZ0NLZnh6d1RpUzBtY3FwR1ltSV9PUk12UzVsX3JWZ1lLWVpRSXNtRlFUa29UTG1Ja2tnSlVvNUtEc3BSTlNNOHN0UUh5YVE?oc=5",
+   "outlet": "Canarias en Pleno",
+   "lang": "es",
+   "date": "2026-12-17T18:43Z",
+   "topic": "policy"
+  },
+  {
+   "title": "El espectacular pueblo de Ávila donde todavía se pueden comprar casas desde 50.000 euros",
+   "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPeGx6eDZkS05zVFN3MUVLd3ZTbUQ2cDFMUTVKSHFERkNCbTVaS1FPN05Yd0dZZlYzYW1mSVRraWgwR1MxNy1UX2Q4WTNwZW83OXE1bzdjRm9HRGJyRlJqTEN2S01VRDg2eGxGX19NZXFQb0p0SllBOExiTUdYSEM1STU0b1NVdzZLM0hoSDJad052VnBxUGJBVzNraS04bWFCVU16QUNibnhELUYwWnZHcElTTjNIWWRCUktWaDNkZUV2S0pkdHlJ?oc=5",
+   "outlet": "Líder Actual",
+   "lang": "es",
+   "date": "2026-12-17T18:00Z",
+   "topic": "other"
+  },
+  {
+   "title": "El alquiler vacacional contraataca tras la dimisión del «padre» de la ley",
+   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQMkU3aU5sbW52T2I4WENPWlEza0xHVGNLNGJOTVhISkMwVlBQdjE5SnVaRWkwaExzcmVQWGZBcGdpbTJ6VEt2Uy1Kdzg1SkoyNGtfTVJZbXhZMk9ublpYLWh5ejdUWmt0THp5elJ5X3pvSTY1U1pmdU45X1V5YW5FUDY2NHFrVl9QY3UtZnNaUTBONmxveXZTSXExcU5pOEQwSG5QQldxTkNsNTNwVFFhaEJSbw?oc=5",
+   "outlet": "Lancelot Digital",
+   "lang": "es",
+   "date": "2026-12-17T17:01Z",
+   "topic": "policy"
+  },
+  {
+   "title": "Adicae reclama al futuro Gobierno más apoyo para acceder a la vivienda tras la subida de tipos",
+   "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNWmVBemF3LWlqR0dEOXZGZ2FxOEFQQnloQUN3WXMyTWhJbHZOOUpfYU9BamZBTU5zWHBWRFBleW14VVlEd185Y1AtNVRZUVJ3RWZwUWxRY0g0WTc4ZkhxdDFVdXk1eHl4UmtlYktEcnlwOFNzOTlRN3NsM0hqbEVhYWthejJQS1JmLXJLQ2dOUUlXYUVwWjUxWUl4alhNcGdSbEdnbGxxUzdWYVI2TnZyczNPdkRUSUlwQjJBZEg3LXd0R3RudXYyU9IBzgFBVV95cUxNVGRSc1FPMGVDTWhyTXVjR213eFdHM1E2RHpVUmhmTUM2LTA0dEI4Uy0xNnhEZlB4NGpGLTV3Q3RhTTBuRzBtMnp1UUFKUElTUllUcUcxd1NOSnMyaFpWdWIyWmZsV1BNN1NEeGJmSFFRbUFfR29QQmRCRm5YV1ZkQmd3WHk4cnE2LVZpaWJBOUVGU1NQNlBvZTM2TE9Yb01QcVBlV1puaFc3ZFgtN1VKVUpBVU5pTFQ0RkZCdUE2OTRpTmc5UEx0dWExU0hnQQ?oc=5",
+   "outlet": "Demócrata",
+   "lang": "es",
+   "date": "2026-12-17T16:06Z",
+   "topic": "other"
+  },
+  {
+   "title": "Bankinter pone cifra a la subida del precio de la vivienda en España en 2027",
+   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPeUhCMFBVNWVNYkQzSkh1MzN2OFZqcHRHbU9va2ViZWphWDBIMklLdC0yYl9wQXA0WFh0WHNVM1Z0SmRXMFFxNmp6UjRtZ2JuN2dCdTZNbFFNOXhuNEI5LUZzbGJ0VG8wUDlSNURza3E1TUVVSWM1eWl0OThQM3M3MjdzWmtpVlc5OWtMZThZME5NTmdtbUtrMnZkTnhHbGhkWndmMnd5MUlZVzNHUVpGYmNxbjdYZ9IBuwFBVV95cUxNUHpiVlduQmw0eVFrbFhRTnpKNG5obmQ1MTlzcUhoVHo2c0Z0SzAtRDctS1VYNVJVVHJ4NjFFY2RiZFNLR2lmcVpUdFQ5ME5JME1DeVoyYW5zcVQ4ckNDS05DVTZmSlB5WUl1bXlHd0hscFJwRFpQTFBMSW91SVJxUm02emZLWGxRN2VWZDBiQW5WSmJmUFZyQnBubHIyLTh4NnFjczYtd3NUOFNueGJGNTdnaFJuWldzb0hr?oc=5",
+   "outlet": "Negocios.com",
+   "lang": "es",
+   "date": "2026-12-17T14:51Z",
+   "topic": "prices"
+  },
+  {
+   "title": "Vivienda, palabra del año 2026 para la Fundéu",
+   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPZkdzYnJpdTZkTVloc3ZTUTVLaTluN1lLZkNrX2p3NC10YTFVZk9jWnVMQjN4YTYyb04xMDBXbUt5TkN6SXdOdV9lSTlOQnB1MW1TU2ZKMC1MMjJ3T3NnR2pKTzNmeHplVUFERjE2WEJWa3BfUERDLXlqd29scWdoamZJZEo1QWRNUzM5dnNjN0xrc3I4QUV5aDZlR3dzSkk?oc=5",
+   "outlet": "Canal Sur",
+   "lang": "es",
+   "date": "2026-12-17T14:08Z",
+   "topic": "other"
+  },
+  {
+   "title": "Las consecuencias del disparatado precio de la vivienda en Baleares: si te toca el Gordo sólo puedes compra...",
+   "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxNcGhZQkJEbUpsOUpkQjdQQXVPRFEwRXZKa20taUJPamZKUG5aNDhLZUFEcktyenRoZVhXdnFac09id29vb212RVN2T0RRTFdLSzF0YkFid2JVaWZ4XzQxX2ZqYzl5M295bFNHdFNWSG9idlZQSHpvVWJKZ3MtYWp5Ym5HSVJPRDhzbl8xUXhHQ0h4TUl4SHljMXlvWlFKblJSdnNZNkxUaXBkNjFZZEZ2TEEwNlh4TWZYMlkyNFMwU1F1ckl3NnRlaVZrV0g2Z3l6U2RoMUYzWXBVWDFsc1pHdk5VQ2hKUERt0gHuAUFVX3lxTE4teTkzbExNTTZEWFk5SW9OOFRuaVZxemExNVRGVWdUajBjMFBWaldYSDBJMzhEZWZyTzJ5NEd3T2tWNW1tcWZ6cHoxWGt4RjM5WEU2V012UnNvV2tDQ3FaT0VuNmFrYTk4b2dGZ2U3ZGFMUEszb20zalpCemhiSW1BYWxwTERWdlloNHFITmMxcHpQQ19ueTlGUGI1UUFTN09BSTJpRnhHbkJiZUNUUVV2WWJpOHdvRFhkcjZPSklCbjVKSGZHRkpDVnhCbnZtNk5MQmhsQzMtdTZEblNjd1huaTdnNFNGMVI3MWMtVkE?oc=5",
+   "outlet": "OkDiario",
+   "lang": "es",
+   "date": "2026-12-17T13:23Z",
+   "topic": "prices"
+  },
+  {
+   "title": "Ley de Rentas Justas en la Cdmx | Alquiler no podrán subir más que la inflación, incluso con nuevo inquilino",
+   "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNNkx0SlVxNXpVOWJuQTAzYU5oYV9EdWROcXkzclNISFJBQ0FjU0pOZi1sb2xKNkM3b0FIX1NyNllBeGlHMlo0akFMUUxvSVowcFdpZXhPdlUteVRtQm90YUt2eVl6dkZ2anM2cHZvaV9XN29Ua1VxM0lqOUd2VEVWa29lYm9wWVkwX2VWVzByS1RWaUZyVFJuYjdRNVpoajZ4bjRSSGhpbVRZb0M1bzRISEMxamZmVVdmNzNCYnlnVDhIUDEtanpiVHZrZ2VyZ0dZcEJuM2xZam5pbmNaem5Mdw?oc=5",
+   "outlet": "Sociedad Noticias",
+   "lang": "es",
+   "date": "2026-12-17T13:16Z",
+   "topic": "policy"
+  },
+  {
+   "title": "El borrador de la Ley de Vivienda Asequible de la UE: claves sobre pisos turísticos y segundas residencias",
    "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBEWXg1SzgzRC11cjlyck9mTGRieW0tZkVUWUZjc3pJNDRMS1ZwbjhfRmhJeWcwMlJ5bUdwZV9CdE5mLWxLc1FoLVdBczVWRFI1cUxtQXBRNkRDZnZfdncxc3hGd1dBUQ?oc=5",
    "outlet": "GNDiario",
    "lang": "es",
@@ -10,9 +266,33 @@
    "topic": "policy"
   },
   {
+   "title": "El Supremo vuelve a poner en jaque las reglas del alquiler vacacional en Canarias",
+   "url": "https://news.google.com/rss/articles/CBMingJBVV95cUxPV0x6ekRaNTdzTThXcmFXck9LQlpJV3ZzbDh5UVFMYVd5c0lFYmpaMjdGOFV0dmVfZ3dwa0k2T09RU29Majc0azZPc1haNWk1QXNOMUFGb0RaT2FCVVExbjJnbU5KWGl4MDc1MWVYVFZZTmZNeENqaGtPRDlXYzVUNTFRTHFEWE5aRG5LMllCeWFvaXJXUUR5NnppSC1aWFhRRGtsWUdkQ3BBMnVydmExQnVhb3d0WjJDSEZFYWY1aE9JSzBPSUU2V3U1UmNYcU5jWXNPNkhFd0JkN0tneWJ2Sl9Yc2JPcHVodVRsS1lOTlhtQzcwMTBJR3pvQzk4cTdWQzIyemhjZ1ZpMVIyT3pHSi1YQ0s5QVNkV0FNcHpB0gGjAkFVX3lxTE5fdVlrZldhenUxU3RjbFI3Zi1vdGxMTG1RUHBmRW42WDllU01OR3hWVTBua0pweklMX1VidXRSTV9wSnhaNXVMT2lvTDBMZzZBZWRDRXB0aExwNjRZMVhiTXJrLThqSGNWTzhmMnlQbmpVQmVqWW5HRHpyVFpxdnBGaHBxOUd2RFN0em5DeENqeUJqU3o5b09TZU01SGtueXE4WVBYaEpQREZOQ0F4eTVRMUVhTTlHVzRRN1c4ZVVOeXBhUFZkYk5tM2MxYUdIUjFPQ3NwZlBfOEhNZzRkSkRoV01FbXFTd1F4UHpWdElVcWFvc0FValkySnhmN1hWWVVoMW9FT19LanNoVFJpU3dIeEh3bkh2VHFoWXM5TThfNlVHWQ?oc=5",
+   "outlet": "COPE",
+   "lang": "es",
+   "date": "2026-12-17T12:37Z",
+   "topic": "rent"
+  },
+  {
+   "title": "Ley de rentas ¿justas?, escribe Ignacio Morales Lechuga",
+   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNWUNLSHc1X205T3QyZTNCc1JNWWgyaS1CMFhiLUZVQ1dWcTk3Q1gxZDNoQVJRQ0ltVm9RMjZ2QzAwaFRya19zZUJsa0ljZ2ZOT2VWMURhY0dEcHpfTlBtU3QzN0pjeF83YTFSYUt6RXRvZVBxNUlZdkpna0JNZHp3YTdoVll0OGxQSTlKbw?oc=5",
+   "outlet": "El Universal",
+   "lang": "es",
+   "date": "2026-12-17T12:34Z",
+   "topic": "policy"
+  },
+  {
+   "title": "¿Cómo se regula la subida del alquiler en Europa? ¿Cuánto se puede aumentar la renta?",
+   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOWGc3MmVQcG9YcnN3bUNUamV0WGhtT2dEUWtmOWRNYjVISkdKWkxxQzh0bHpXWV95bDhycHBmYTdUUDJHNm5rRlBDSjdHUHYyRlAtNU1LR19MSTJ3TGNYUU5zaTh2dWtXSGhPQUxRcEpHcTJUVWhIVEVPdm9JYUttTkU2SXdxTzdENTRKWHo4SGhHYnptdXNBR1lrVllaY1g3Nml4eEIxMNIBrAFBVV95cUxOOEtzdWRuWDFaQm92MERXR2h4RVY3NzZjVHBud0IzTmRON2dacnIxVlh4SjU3SlJXbVcwUTFBZ2VZTkV6dGNXY0dHeTB6YjJETWEydlRsWUpUdzVFSkZhT28yUFNQczlHLUFQdlJCamlKWXN0ODNETGFLVE5NaWswU1RiR0hYZ21fTURyT3pIbklXdnRsRjh4R0l4a3cyNDVQcnZQSl9vRUJreHRB?oc=5",
+   "outlet": "ESdiario",
+   "lang": "es",
+   "date": "2026-12-17T12:22Z",
+   "topic": "rent"
+  },
+  {
    "title": "El gobierno alemán protege a los inquilinos con una nueva Ley de Arrendamiento",
-   "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQbXNDVjM4QnUyWWJpWEtzMGZVUGxfNG9XRDBMU01lXzExWmlWdjFXRTJ6U1ZzeGp2RVJoWFNqSzJGdUNBdGNJLUwweEE2WHFDQUFoaVZSYkw0UVdydGdJOXc4ZzA3YWtyUTlLd19uTWkwaE0xR2gwdGtibk1MMzEzdWlrVHJsMnYxeWctUGtfaFBXY0Z5SFlfcjZTUk9uM3dCZkZlOGlFMVlWYnZqbjlzYmQwUENOUGxLU3l3aWVKSGdSV01NdzUzQW45UWJTQW9SN3lR?oc=5",
-   "outlet": "El Norte de Castilla",
+   "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPNVExaHlUWWRBWGk4eDNoM3VlYlhtOU9PMmk4RGFTUC1GSTZabUppblkwOUZlOXdHUG9fYzVxUllFVTR3dVdlWU0yeF9GeHR5MXhLVFc4VTlFX2k2RVBSZFowSHQ1WVVtbF8zbHBZbGQ1TURxYkxPRVE4ZjBwQTRfZzdFT1d5TFFSanJPR1dFZ3VfTExLS1BoMzlidVVTWFNJZTNlRnMtTFl4N2RZMWhOeFpSSDAxQlozeDI4V1hYU3k?oc=5",
+   "outlet": "Hoy",
    "lang": "es",
    "date": "2026-12-17T12:09Z",
    "topic": "policy"
@@ -50,12 +330,20 @@
    "topic": "other"
   },
   {
-   "title": "Ley de rentas ¿justas?, escribe Ignacio Morales Lechuga",
-   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNWUNLSHc1X205T3QyZTNCc1JNWWgyaS1CMFhiLUZVQ1dWcTk3Q1gxZDNoQVJRQ0ltVm9RMjZ2QzAwaFRya19zZUJsa0ljZ2ZOT2VWMURhY0dEcHpfTlBtU3QzN0pjeF83YTFSYUt6RXRvZVBxNUlZdkpna0JNZHp3YTdoVll0OGxQSTlKbw?oc=5",
-   "outlet": "El Universal",
-   "lang": "es",
-   "date": "2026-12-17T10:08Z",
-   "topic": "policy"
+   "title": "Spain's appeal to foreign buyers: luxury homes, lifestyle and long-term investment",
+   "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPRkdNMkxrakgtYVZuMjh1M0dlWEpCZkVWbzl0aVk0MDdKYldQemJTdjZYWDR6OFNxZW04aElXWGQ1VnlIbVdsY0dINkRiQndmbklnN0JnVWp2UGhIblhJenIxaTNER0JpbWNMbER6T2h1UllyeDJ0d0VGaVFMRHRiMmlOdmthOXZPc2RSa01WR0pKbXJibVJsR0xkZ3hQaXhtaC1SUjhPNllHb1VzX19zUzlxMWNDWmtTRl9rbVRORnFLTV82Mjl3TlEzN3NlV0R1S3dLVW5MV1phdDVsS3ZOb1VTNNIB6AFBVV95cUxQcEpEZlpydGNRb1k2Q2FxazdRWHlJdWF3MTdCUnA2TEZndlJod1lPNGVIWlYwSUdkZFFxVDdpZ3RueHRwZWpkSmF1Tk80cVBlUlZNTFFjYU9kV0g2Q3pNZnR4bFBqQ2NfZ21mNGpSQXhrVUljVlBrQkpDa09QSEQ0Qkdkb3NFVjlZWkJma2RvbExBV1ZRelcwd1lWRmlVM2N5OXVMTVJ0dnFSV0FHNmlFX2NRU1prMl9WSjBfODNYMkhfQ09UblptRDZQOE1LMWlkVXdjcy16T3ZaYTJ4VlFRYllJTU15aXQ0?oc=5",
+   "outlet": "Idealista",
+   "lang": "en",
+   "date": "2026-12-17T09:46Z",
+   "topic": "other"
+  },
+  {
+   "title": "New Year’s Eve traditions in Spain for 2026",
+   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNYVpweUxPaGlmUExwdHJWWTZ5aUhOSGNvd3VHRkhzNWJpbGM5bDRnT2xVUjBQMzBDRV9JMGx4cGpPc25Bam00SkhwczYyV0xWWlp1WTc4dnJqclNsc0ZWejJ1RDdHX2o4Q2hoUkVHNlFiWU00ei00c1k0MlZ0RXMxaUh4S0UydXBmb1Q3dlhiWXhPTVBsdXJ4b0JnbFZrY08xczZxSTdyTjHSAa4BQVVfeXFMT2FfVEQxWHJlenV6RlhNcDEyTExaaFhpVHg4d3RjdWpJUGFnSG1BRVFXTS1wcTRCNDI4QWh6ajZJSWtuMWQ2QU9HTVVsRWw1bzBkRXdQb2FYUTNINzlnbUZKZU5lbXNJRFJnTVZtWDhJQmtoOHZ2Uk1lTnU5SnRUZEprckxiMm84dnIySEV0V2RuUGhpbFZHSGFmSlF2UDNGWFU3UlVKUXZCRFV1ZGNn?oc=5",
+   "outlet": "Idealista",
+   "lang": "en",
+   "date": "2026-12-17T09:00Z",
+   "topic": "other"
   },
   {
    "title": "Housing Crisis, Rising Costs, and Local Hostility Cast Doubt on Ukrainian Woman’s Future in Spain",
@@ -63,6 +351,30 @@
    "outlet": "Inkorr",
    "lang": "en",
    "date": "2026-12-17T08:32Z",
+   "topic": "other"
+  },
+  {
+   "title": "€500 reward offered to anyone who can find a year-round rental in Ibiza",
+   "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxQZVMyc2REMEVqVGtwMUtRbFZqckZpMV8zZjhGY2wwRFRfQ2JkQUVOR2pxLXZYWkd0SEJUZDFteTJseWZsZldPcHFJZF9sbkxkbFU2azBFX3hfTTNTbmZESUpWSngyOGQ4Ry1oTm04VFBPUjJMSFVQbml2MkZvMmpvVV9CVzZGNV83eWMteHVYTjBtVWQwU3p1NzZ3bEZrM01GUExkZ1p5TGZ0VWYtUld4M2FzT0xPNm85dVp4Z01ZVjluMXlrb0MwZ0FsRDBhZm9KcFRsSzN1MFB6M1VycWFIVVUyeUg0RlHSAewBQVVfeXFMTlhTUlpEVTBNMjJXWFVYVFZjRnE5THRTLWU5YTd4aEtxVm1Gd0hqS044ODRDVkNrU0VHbFpMdnBwU2pIbWZZZFFfNVU0czR2MHMxcXhDRzJ1SDRjQUNkc245VWVoWm5iNW1qVm1zTnZJelgyeGY2RmVLMEdReUktV1NVOTNiTFZ4akthM3NsSF8xSlVucXZBblQxTEpyN1RMN0c3aVRMUzlGRHZkbXFRdldzU3JMcllVRHNyLTdKU0kyWkxiVmxTQ05NeHlaMTFKWF9qMExtZjZHMDlKS2t4WGxOTkpiVW5lbmhGb2k?oc=5",
+   "outlet": "Idealista",
+   "lang": "en",
+   "date": "2026-12-17T08:00Z",
+   "topic": "rent"
+  },
+  {
+   "title": "Flat prices in Spain have almost doubled since 2013",
+   "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPSUlZNUZ3QUR1OGlJLXdOOHNOOW9UYlhMRGZjek1MYUc1OWZCdUZRYlEwaGJRazZrYUdoSWZpbUZ2cW96d0JkNG13UENmREFxNU5oWEE0OXllTmNFbDR3SHBkeUZhRS16TVFUWHNEb3R0Xzhxckl2M3MtQ081aFZPWnM4X213T01zMTJLSUE2YVVxeWNNZlF5V0tKcC1VY1hnNF9URDlxMldJN2xEQlQ5c21IRTBHWmluX1c4cGxUbi1UNl9OQkdGaGJn0gHPAUFVX3lxTFB2eVlQV2pHZF9oZzlLWXVtUnE2YzVYc0ctc19MZ1IzV0I0aG4tbHg2UndBckJMa2RMOVppMDZkOTdTeW14RFo2VFNVYmNwNVRtUnA5XzFYZ0EzRnZtRzhaUFM2V2MyX285ZlJtRFc2SmJzT1VKaldIQ0tQZG5EdHZOenNWV25yREV6ME5uaVowdXJaWkdWRG5Bb2JLTEgydHZaVUszOHVldk9WcEFzMVV2VTBKOGJoYUZINTlJRW1mZ1NCUVpSbjJHSkluaGJpQQ?oc=5",
+   "outlet": "Idealista",
+   "lang": "en",
+   "date": "2026-12-17T08:00Z",
+   "topic": "prices"
+  },
+  {
+   "title": "Spain attracts growing interest from Europe's wealthiest buyers",
+   "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOYmhZV1NzZVVVQUlJcFNpTmY0V3djYnZWTXJUWlUtZzhVXzU5OVk2SFl5RnlndmhrMzZyQzZpV2xjTlpIdmtWNnNJYzZQdzVjY2VMYVFibFRxVzkzUklvZk81OWxWT1JNZjN5bXdtdXowM25GLVBBMDBvN3NvVVZISHdRYkRtelBnNlEtTWN6cWZZUjB3UlpLRkQteVB6YU1OaEZUM0ZCTVppWlJlUTFreWFkam1YVjBRXzRHQlExQnBVMjJYbUpEeFNGVkVWOVdkYlhMTWRIUVFZY0nSAeABQVVfeXFMTXk2VXdzWjFMWFkxSWVzbDdudzJnaTZrVE94eEw1ZF9TalZSZDhORkJaTVJkUW5kcGN5YkxKamg1MlZsWkdHakk4eWRHZXRMNXh5UERjekVMZno2Z012QTlhYnZCZDhXUWZ5TE1EeXdHMFFmc2NYdmNSWmQ1R2Zwc2hFU3pHdzdSS1RjZHZUUWsweHRSbGQyTGVRcnA5Mkl0OWprZU9JT3d0MG5BcUktaURMYmFpMUwtX21iZ0gtUEhqQ1VvcWhsUDcwSkhJVU51UnNoT2NOQkJheWpXTU1vZU0?oc=5",
+   "outlet": "Idealista",
+   "lang": "en",
+   "date": "2026-12-17T08:00Z",
    "topic": "other"
   },
   {
@@ -106,6 +418,14 @@
    "topic": "rent"
   },
   {
+   "title": "Cómo han evolucionado las hipotecas en España de 2022 a 2026",
+   "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOY2RvOG9qVzM3OWF5YlhrakJQVGRSNVZLaTU1QXQyZExhYlg1YTV3eEQtRF9NOFl6RG5tUXE4dy0xTmctQ0tPdmhzWTUtNXZ5WFhxbk55Y3RZYmtXM1oxVTI2c1RqdW1JeXFGZDQ3ZFVyeXhhdFBQY0ktNk9CX2hUSmNydUdsRGc?oc=5",
+   "outlet": "fotocasa - blog profesional",
+   "lang": "es",
+   "date": "2026-12-17T04:31Z",
+   "topic": "prices"
+  },
+  {
    "title": "Blindaje a la vivienda protegida, límites al alquiler y multas de hasta 240.000 euros: la primera ley de vivienda de Asturias, al detalle",
    "url": "https://news.google.com/rss/articles/CBMimAJBVV95cUxPaktvVThjbXA5YlBuUTh4Nk54bHo3bG15ZFV5TFczSXE3TUZnWjlhbGktNmN2emYtMmtjMVlxcEg2RzE3cnFodDdUYUJUSTFULXpmQU94eHpJTUpiTXFTVENfQW84dHJOVTlkR293WEIwbXJTSEpuZlZBbW9UYzNobjdoTTY4WWRXMWtoMXkwMnZSbEFEUmctamFWa2wxNmpMQ2RKSjk5Q0g0c3R1V2JJakV4akNOVjRwbGt0VXNSVUlkRUhFMmJ0RnlLNEZrQ2hpWlJuQXRZSzVaT0g3bi1xQkpMcHhhOVFiRm5zX1E2Zks2enFMdDRvN0FGN1ZrWG05MjNsU2pwUGRDMGNBNU5LMW1GVGZKdzFV0gG0AkFVX3lxTE1NTzNQWFZfbDJZaFd1dXhRWWxrek1LZVlOc0M2LXZmWmFqcTJlVHZjNEdrRXVfME9qY0ZmY1J3R211eTh1aEJYNUtxYXFQdkJ1cWtabHpwaGR0emwwMEUzVjNPdXBhdFY1YkV6SVUzNVc3UGdtOWtLTEJoQXBZRVlFSW9tNHM5ZE9weWxMd0gzUHdUYVNpd204YmlyZFVQbHNId09FNlJPNmc2MlhHUFhEM1ZQS3FRck96Wm9QMFB5ZFdGbzZiRWI1X0lVYVVnMUVTQ3NfR3ZhTXpvTGJ2M2k2dDFEZ1pNWTJMaGhpRkhsMFNrS1JGazNmMGRHOTFMSHd0ZHFwZF93eDY1c1ZFLUZBd1R6XzNWSnU3Rzlfb2hRT2k2Y0dpQTFSdER6ZFJtQkRJSHRV?oc=5",
    "outlet": "La Voz de Asturias",
@@ -114,9 +434,25 @@
    "topic": "policy"
   },
   {
+   "title": "Los precios récord, las subidas de tipos y la \"incertidumbre\" por la coyuntura política, detrás de la caída en la compra de viviendas",
+   "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxNVnIxVWdWRTBlSFlSYndBcU10d1p1M1dIR0hLblptMGEyel9PM2lIZkRjRUk5dnMyUGo0U0RFTTdYM2pIQzIyMGhycTJHN3o2QldmVDRDc2NrS2hxdHJaX19XRmdna0ltRjdkM012M2lTcEJlbFJWNFhIV2lGMnJIeHBEcE5lMVlEaVVaVVhsdGdmM1JscmRTVnZyUUE0cVhQc0tsb0tVUDFMYlBsUnVNMEJ5NnphLTFaOVczQzlRS3Jjazl2dTFObnVOTVFHS2cyTnZFNHBsR1lUUUZEanRWVGVmTWNIMDjSAewBQVVfeXFMUG5XQkxDVE4yak1iV21kOHBLX0hDNXlvUGozWTVpUWNzNlVFYzRZS1gzTk81V0ppNGJUZE9YZmNKZFRNdVUtMnJ5TFdNaEcyaGV2OWp1WFE5clhqQkprR3ktejI1YnBvc0JOYjNfcmdBalVSNllpbXMtRlhjN1ludGVlR09KUnRVZVdyZUR6Q1B4YzJUbVE5ZDZXQmx4ZE0ybE1EeW9fWFlFNDZid1FodC1fLXYzV0QxeUYwbWpCS0x6UDl3WEI1X0gyb3RHWWpIRjVHXzZ5Yk15YUFCcUtXOXMwS3RKZEVsbUJoV3c?oc=5",
+   "outlet": "20 Minutos",
+   "lang": "es",
+   "date": "2026-12-17T04:00Z",
+   "topic": "prices"
+  },
+  {
    "title": "El déficit de construcción lleva la crisis de vivienda a una fase desconocida",
    "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPcWhQNDlLZGtMcUtzeXhaR2xSNGFEY0I2Z1JVeGRNbC1ZNUpRd1pzTXZjdXRoVUhOTElMb1pJcUQ2eGxrTUlvNEZ2NzMtLVhya0p6ZUlYUmh1OHVjbHA2dFR6M3c0dlFOOGZPbzgyNmR1dDJ5VUtYQ1hJQmk1dWZNamdlSk5PVlpMWEh4U18yQmVwY2tYbDFGYjFIQ21TZWdzdkpBRmpNdk5ueVY0SV96OVJfYUR0VVpMMEE?oc=5",
    "outlet": "El Confidencial",
+   "lang": "es",
+   "date": "2026-12-17T04:00Z",
+   "topic": "other"
+  },
+  {
+   "title": "El déficit de vivienda en España alcanzará las 934.000 unidades en 2028",
+   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQNGZtRVBEY0dVR3ZKQm4xVThlOG5qR3gxeERwM2JlVGlqNDFVZmtTYnpISmMybVBiLXQ0RHJ5N2xFLVhtcUExQjZFaFN3NmxocEFHT0Q1MEV5NDhCQjRoMWxwaW05VjA5cFFtdXJFOGxCVDkyT250V0JyM01PbHBaUGI4elBaV0g5UG9pSFkxUms0aXk3TUtHOXA4eGJBTG0zR2c?oc=5",
+   "outlet": "Focus Piedra",
    "lang": "es",
    "date": "2026-12-17T04:00Z",
    "topic": "other"
@@ -130,355 +466,19 @@
    "topic": "prices"
   },
   {
-   "title": "¿La renta puede subir si cambia el inquilino? Esto establece la nueva Ley de Rentas en CDMX",
-   "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNeG9FeWpyOFdYd0hJbUZoaHRyZks1RHl6M3JQNXRyTXc4LVVxTlhzb0otNnd4N0drUEVVbTV4OVhMenN6ZXBqY084MTEzS1VHM0JUWHJPMEgwNVdfTmVDRFVMaWtfdGhaajlzRWFDaWZsUThfeFhFTzFSTkFRY09mckJ5TU1FdEZmRjZwcm54UEc?oc=5",
-   "outlet": "Expansión",
-   "lang": "es",
-   "date": "2026-12-16T22:43Z",
-   "topic": "policy"
-  },
-  {
-   "title": "Brugada defiende Ley de Rentas; descarta congelamiento y afectaciones a propietarios",
-   "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQMnRvdW1RbUVQZDRkczh4anUyd0J6a0RqR2lLWG55a0NpbUdxRzIwanFpVldUbWZXU3Y3VzVVc2R5MFlZTmdvbTNmTU5FU19ZQ0Y5RjVPOUlyV2NMR2VWV2xCMFAyYWtVTG1nYUhIQlhISG0tMVFmdU04QmpMRVVZTWpTUDNxSFBVUWwzTGNLcnNHdmNGWHZ3VElvNm5rVXR4OGpQSG1JTGluSnZMSHJEZGNKd2M5OHNKV1hJNy1hMEVxdXdkd2JBcnlfQms?oc=5",
-   "outlet": "La Crónica de Hoy",
-   "lang": "es",
-   "date": "2026-12-16T22:13Z",
-   "topic": "policy"
-  },
-  {
-   "title": "Ley de Rentas de CDMX divide al Congreso; aprueban límite a aumentos",
-   "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNaWJ5VmZTaDN3bVJyWEVfeDJSR2RQZy04UENJNFFZaG9wRjQ2WkI5S3hrcE1RWS1mSVNZWTBkZFNQS0ZOTVJGZ3lEaVd0MDRXNkd3Y0doNWQ2enZmbVhkM2E1dl9ZWHJPbXhLLXlXZ2dEdkRpZW5iMi01VWZjT2lPczljbmg0V0o3RGV0V3pIeHNfZWRsdkhpbmpnVU0yaXhPQkdUMHkxV3N4LXJrc3Q2bUlPcVAxaWx1RHVNMF9vc9IBxAFBVV95cUxPMlhMUzZXcWJHLXRFeWtrZm9KR3F5YTZaMWQ3S1FmdDcxcHdseHg3dm9VX21GVlBscG0zcEM0bWJWTHF5by1UWndFWWFHYnB2eUtvclc4T2ZpWldIU2RoTTMycFg2Rjc4NUpXWTFIVTh4b1BjNG9jelpuMnY0ckg1MTFnQ3ZSd2xLYjUyeTZyVXVIVHlreURhMWFncDQ2U29KWmUxcWZZeFNPbWg1dkVrZ3BNRm9XVE5UZUNqY2RpM0tYejNQ?oc=5",
-   "outlet": "El Economista",
-   "lang": "es",
-   "date": "2026-12-16T20:01Z",
-   "topic": "policy"
-  },
-  {
-   "title": "Aprueban en CDMX la ley de rentas justas tras 21 horas de sesión para topar alzas a la inflación, fijar contratos mínimos de un año y limitar depósitos a un mes, mientras caseros y empresas debaten su impacto en el alquiler de vivienda en la capital",
-   "url": "https://news.google.com/rss/articles/CBMipANBVV95cUxPU1l2dTlENkUtV2tadmdnaDJhWW9ySHNhOFVsTDFhN2NvbktIdVdpTDdBZHVEcTZRZ3N3M0xmdTIxZDQ1cElxYjBvUUdYaHg2dkFNX0g5emZYWE83M0VXSUpzM2oxT29MUm5ldXdDT1o2emVIZTVEMGkyTTRjLWFpZFczanRSaUVSOVNnYlotY04wSXZfZDc0NXAta1NqZlJOTWhKYUZsY2MxZENCdmZ3WU1FQXpFc1hXTy0zcHdxOElYUDdfcXJuUTh5MWpoVktna2RjRkxwdkczX2JVR21xTEtOY05qMHpPa3VmT1lOR2xrQUMtOXE0ZkliSW4wQTFJTE00WVV1WWtPWHRMM3lYVldaVUdxcVBSN2MxMVdMR0FqdjBlLWsyUTRZdzhHa2tUbGtGTkdZWEVPN0xSX1MzV3hjVGkxZUlWNUxETUdDYmtnSEJqWnd1VDdfVGFrb3ItWmdueWZCVnVCZnNrbEVkQXR3d1ZpT3dISEZUeEpXOV9YZTNhWm13QVhDc0JlZzY0QVozMTYyMkVjaHktZzN2aDNnVUbSAb8DQVVfeXFMTnhkTmdPb25DYzkwcUs2Rk1yTmctRFV2NF9QZlgwR2JEdnhXbGxSSS1pZDVBMV9pNlFPMTFGSEFwX25jMC00R3JoSGhiVS1tTjhUWFdJeE1ueXFPZ3FWLWRYZDFsdUc0ZGVHM0QxOE1SUUdRVE5HRkg1QlZtMFhZZ2Zxc21OQzF4VDJKdDJsOXFRTUNTZ0h1a2czZmpBWDdOcW9kRWd0S0xSemJ0SlB6a3BmbTdMTmVnMmpmV0tic25Lbl9hZk5jbHNFWFFDSVFRRjM3WXEtMUNHOU1mUHh2UUFHU0FJcXMxSEgzWUZwMEVrVTlZTUZPWlZ3YTd1WTRDblNaYlRvQ05XQ2JBeGh6NWNjMDhOSXRMX2lBcjYxaUprN2g5ZnpZUVVxVVBvTmotQTQ1V0NWTmFWOW5JVGpuYU5WTUtpR0dpWGZuQ1Y1dXFYYUh6Z0tHenhPcUdlcl9qN0NpVGEweDZENHJzcHFwOVdhUGJub3BibEI0N3czWHJ2Y2hTVzdQeVdFTUFjN2dISDhJdTEzNW9XUGpfQlJCQmo0UnI0dG9kdnU2cDNZRnJnV0JHUXViR19leVNWWHdn?oc=5",
-   "outlet": "El Imparcial",
-   "lang": "es",
-   "date": "2026-12-16T19:39Z",
-   "topic": "policy"
-  },
-  {
-   "title": "Se aprueba Ley de Rentas justas en la CDMX, que impide que el alquiler suba más allá de la inflación anual",
-   "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPQXhoQmUzWjhLaUNLM0o4QjhRMm5xVW9OQ1NzWThzcXpkdXREZ3VQODQ0M3dIc21ZRHN1Y3dOel9JVGJqT2pHRF96MHNNcW4ybDY0VTZnQTVjcVlIcTkyQnVOSy15YWlBNW5MdDJoQVFuRzY3NG9sOTdZcDQ2NG5LM1lZbHpVczE4VGt6TUlXd2tOc3A4TTM5SmN1d1Qzei05LWdWVlI3dXl5elhTZGM5SzNMOVlEeEM1MEtDMkthQ2psb1ZHekRjTWJIVTk0OW83VG5jdml30gHqAUFVX3lxTE9fMmc2N3FJUUhpODVFMkNhWUEwdTFYYV9SZmRlTTFmd0FyMUl5UGM2aVhJajk1dXBSanVnMG1MeG8wSG56ckd5UmdtWlk5anAzYnluNmZ6b3dfbER1bDNOZnozMDVHakRnV09IZkE2b08zMW5fOUVUbGRBdWgzbUhRYXotNzhSODB0TEJDX3IwVkx5WHM2T1czRzlSVTNhWXdIMVA0RjI5azl3YUN6Zlp0RU9oQ3hVc0tzc2ZFRG1wUGxYZHE5SWlqVFRHRndoZ1Q4TUZrZ0hsbUN3cUNKMHBNYk5uZExlU0gxdw?oc=5",
-   "outlet": "W Radio",
-   "lang": "es",
-   "date": "2026-12-16T19:29Z",
-   "topic": "policy"
-  },
-  {
-   "title": "¿Ley de Rentas Justas en CDMX Baja los Precios? Estos Son los Cambios y Posibles Beneficios",
-   "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNRWNKR0tFQldNUUotVVItMTBBOGNvTTZKLVd4MzNhNmQ1SmxqTFVuYy02akpYdEZnanRDU2R1VHhnNzJOQjJQcjMzMkxPTWhyRXg0YlI3R2c3SVRwYVRVTEw5TlBDcnlqdUh0TFE5RjdkWDczeXVrbS1iRDFsVnVNM1UzSzZoamlOYmFzTHFBaEdBVmp4eDE4MlJQRENzXzRtQk85RHczN0lHamwzVDZ0YzdvSnZ6NnczSlZR?oc=5",
-   "outlet": "N+",
-   "lang": "es",
-   "date": "2026-12-16T19:22Z",
-   "topic": "policy"
-  },
-  {
-   "title": "Nueva Ley de Rentas Justas de la CDMX: por qué está desatando polémica y qué cambia para propietarios e inquilinos",
-   "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxPekpiWTBFZ1ZyZTF4T2JEelVDRkF2bmpfMVpUQTM0Yk5IVS0yeTlQM3RpM3M2aklGUVFDakdXWXc4SFRFR2Yzc1NKZE1FbDB2VnRHQWUxd2ZxNkNFVUZucU95MjhnZDhNa2RRUXBpQmRqQk5JUlBReHNkYjdDczk5WXFHdHh3LWtFd1RkTmwwa1c4eWo0VlQySUY3WHh1MlJsR0wteVFobVRZdGtEMHFaeV9yRng0aEZSX1NMRlpoSmQ5MWh5RE5JU0l1Y1lxVEx1YVV0VkJrU3FMNlZHNkdISjVwNXNzLWl6U3FIY3NSZ2NiNXRCWnkxWkFR0gGUAkFVX3lxTFA3U1ZwajQ5Q2Vsa3VWckdRWGVwaXMzMDRfZE53OFJvdDV1WmJGMGZSakR3UHZsWVM4b0xWN1RUTm5URWNfRm83M0JfRDMzdnEwQnZDc1Rldmpvc0hIOHBHbndNajZQcDZ5bXdoMXAwZWlPMzNXUnZPN2dBQkl5ZGVhYnlhVGpobl9oUUdNY1hfRGNPdUpkdmVZRElPS252Tmdwczh0Nk82SXpRNHJLY2pWU3pKN0xDUVNnY3Q1aWN1TDhQdFJhZHhhUmFqMjdyUzFSLVhVTWItS1NuUmNHYURnQkk0ekp4eGphTlBlQUdoWVFzczRBOGtFWkRfSlRGMjctYV9BbW1IZVRfQ1dyS1FzRUJlWQ?oc=5",
-   "outlet": "Infobae",
-   "lang": "es",
-   "date": "2026-12-16T19:08Z",
-   "topic": "policy"
-  },
-  {
-   "title": "¿Rentas más justas o menos viviendas disponibles? Los efectos de la nueva ley en CDMX",
-   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOTnRlSmVWZ2M4Q0EtTGRwNWxkNS0weGlzMG5aZmlQOUI3Z0VtSGdkRHF5Sk1xakhXNHhXRm1CQ0xuVVhKeEVyZF9qSGJ4dDZQT3lQV0JISXpzZzFubFJOU0U3b2twUHlad3ROTFFsOVFhWjFuM1pNZ0NJZkJJYWNHbnZseEFQcFlrYlpwMi1Db0RMMDJ5eHVIb05lUVJwRzFmR3ZjUmJCMUI?oc=5",
-   "outlet": "UnoTV",
-   "lang": "es",
-   "date": "2026-12-16T18:37Z",
-   "topic": "policy"
-  },
-  {
-   "title": "Ley de Rentas Justas en CDMX: ¿Hasta cuánto pueden aumentarte el alquiler por año?",
-   "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOaWpGenRZVHRya1EtTXoxNnphM19tZy0wdWRPWGswWnBtTEJGcHhNb0lRek91emRJWGp2WWswOGpJUnljZXYwSmpGYUdTRHBIeGNaRWhOUmV2a3lTaExwek5MMDVaSU5LWkppajlMYU1BNTRvQVI0Tzc2Z2Y0TWRXOFBoUndqTEM5bV9wMmRWVHBaTkhLS3RaS2lGdl9ZQVhseHA3NDlON0VoaDR6SUNxMklIMGRKLTd4VVUxRU5wRGhhZUo3N0w4?oc=5",
-   "outlet": "El Financiero",
-   "lang": "es",
-   "date": "2026-12-16T18:26Z",
-   "topic": "policy"
-  },
-  {
-   "title": "Rotherham paedophile Mudasar Hussain arrested in Spain",
-   "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9iVnI4aXV1TDQ5dnUxYUZ1Y2lvaTJ2MmVHaFhpN0g5emdRVlFkQ3FNU2JUaHBsaFdrNXJRdjJBaG9DcFpjR2VVSjRITnF1elBxZHlPV19KMm1ZR0U?oc=5",
-   "outlet": "BBC",
-   "lang": "en",
-   "date": "2026-12-16T17:20Z",
-   "topic": "other"
-  },
-  {
-   "title": "As Spain Shifts Right In Latest Election, Black Americans Weigh What’s Next",
-   "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9pQlRZTmxVM2F6bzdGc1VraGdSVF9IcGw4TnZRUHJYR0FTQWcyMGt1RDV1N3VKb0tucXFjbWR6cFJzMzR6WFlJT3NVSnB0TUhtbURYTDBNcWRWVE50eWxKWmx1NUk?oc=5",
-   "outlet": "Travel Noire",
-   "lang": "en",
-   "date": "2026-12-16T16:28Z",
-   "topic": "election"
-  },
-  {
-   "title": "Cádiz es la octava capital más cara de España para comprar vivienda",
-   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPdUMtUE80cEpWZ1BxdzBTbDlrSXZsSzlPMS0wa09ObElud2xIeHpPcTAzYmZsOEtXRlgyMmRVRklfeUtjUkN0MVNZZmVYdlp6WC1EcWg2TDg0VFQ1cVNUTVVxY3VrRlBhX2ItOUF4X3ZyRWZnY3N4ODZYRUJROWgyaVU2anFwU1o4TW90S1p4TUZmQ1VaMGlWSkZPZzZ3cERvSFN5YzBOZHAxZXNvOWlYQjZLUUcyTWp6VUE?oc=5",
-   "outlet": "Portal de Cádiz",
-   "lang": "es",
-   "date": "2026-12-16T16:03Z",
-   "topic": "other"
-  },
-  {
-   "title": "Resultados Elecciones Generales 2026 en Casas Bajas | 29N",
-   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOU2JWNEsxa0tzREkwaGlUbnIxMjNyYzJzb2hCSmJyMWJoWWRyZzRXMzlocFN2eVlQS3d3c3RIY05rdVlwanFHRGNicm9MV09NTEpySVZDendRYTdTMTg1RTE3QkpCRjJjNHM1TlAwcVB1ZnhoNFhzMUcxRERHcXc0NUZZNWFTZm5tOVFZSUpvTDRyRzhMeVU0dW1uWllvYmJzRTcyelg2d1FFcTd6LXd6Vg?oc=5",
-   "outlet": "El Norte de Castilla",
-   "lang": "es",
-   "date": "2026-12-16T15:50Z",
-   "topic": "election"
-  },
-  {
-   "title": "La Comisión Europea amplía las ayudas a la eficiencia energética de la vivienda social",
-   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNM21pVVh4bzhiSE1PM0prM1RXTDRxWHNETDNSR2o4dHRnV0V1ODA3emFObFBKbGYyUlV6MnRlaklqTjYybnN1TUpmTVN5X1hfOFBhaW03RXJNLUs3dEJ3WWVPRWhRVFk3VHlOUjROMDNxMFNBTUNkTkY1M1NaX0JPcDhFNjh1bS1TREFLVmpfLTAxOXF1Mk54TC1TbklmajVjN3lqMUxJTlJvdk8wME1EQjRfQkJiMkVuNHBFWUlR0gHDAUFVX3lxTE8zZ3lFd2pob0s5VUR5TEo5ZnpiZWRpdWlQc2RrQU42Yzg0S1ZUTnY0SWg0emlFZ2NpTENjNnlXdlNqZkdqWkxlZmtjbGZDNmVwRkhkbTExdU5RUFNFWW1fei1aRlAxOFd5b2FiZWRzcVIwczhOVWVPWGRJSk1vWURQUWZDcTF5aVRPTVZSTlhhR1NwTDlzRHpuYU1hcktMeFo0YkFKaEM5aUN1WWhZWnJJYm1VN3pUMnB3RGRMM184Z1dLSQ?oc=5",
-   "outlet": "Demócrata",
-   "lang": "es",
-   "date": "2026-12-16T15:32Z",
-   "topic": "other"
-  },
-  {
-   "title": "Cómo funciona el límite del alquiler de Nueva York",
-   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5GTHp2V04wM3JMUTVNVk5qTWJvV1ZGQjNYZWg0VDlJTHFaYUlHbzdqekhOeVk5eWF6SnJfNkxDdDdCTW5ucEVudjBHS1M0azY2SXVzbmVhQmRUZTFFc19UQWw3bWtSYkRNYktyX09kY3U4dnlmN3cwNWdhTEtHSFE?oc=5",
-   "outlet": "Fotocasa",
-   "lang": "es",
-   "date": "2026-12-16T15:28Z",
-   "topic": "rent"
-  },
-  {
-   "title": "Guía para entender la Ley de Rentas Justas en la CdMx: ¿Qué es lo que va a cambiar?",
-   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNVmk1OGRmWTFPTTNQeXVIMWZSbl9sVmEzelBNQUJyUmxoZVItUGR2UW1lbjR4cW5pNHJjclY0VTRSMEtfYUwxR29YU1ozQk9rTUhxQXBXOE9QVDN2ZEk4aE9sLU4zMDVyb2VYNlFSZzk4NjFUOGxtM25vdjZSX2pkRWZDSks4Vm5DQ251RkxMWVFyQUJlM2hDTWxNSUxsQU5ISlZiaFFFM0liX3ZObW4xNnpKenJEZw?oc=5",
-   "outlet": "Sin Embargo",
-   "lang": "es",
-   "date": "2026-12-16T15:24Z",
-   "topic": "policy"
-  },
-  {
-   "title": "Congreso aprueba Ley de Rentas Justas en la Ciudad de México",
-   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQZUloMFJzM2h2dEpDcnpiVklIZ0FyM3lzZjFtN1U0eUd1cV9JeUhERFc4ZmM1aFJVTS1EMUVmVGhvcG9vcVVlWkdEcENCSFJUWlF2NTJmZVpBTzZ3R0duSk9jMmFkcG9tdzVqVVJ5V0lJanl2dHp5YTY1ZzRDVlczV2ZDVDJKSVFrUjBhZUFSenctblBWd2hIeFpvb0c0QVVNUHpISC1sNFRMeWxUZ2RSU2h5NDdHRXRz?oc=5",
-   "outlet": "La Silla Rota",
-   "lang": "es",
-   "date": "2026-12-16T15:09Z",
-   "topic": "policy"
-  },
-  {
-   "title": "Qué pasará con tu alquiler si Feijóo deroga la Ley de Vivienda: los cambios para inquilinos y propietarios",
-   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxObDZkZDV2LXhvbWZxMHJPVnBVM1hodHBhMzVLdFlLZU9JQWpKUVVPbEZsWVpMaHBZTjZLR3JGbXB2dTBmdnhuWjJhaDBpb2pvdGlScmoxTWI2OXJBSTZBVW5DNlU5UTV4eTVyNS1HN0stYUdKMHFjVkFsYmZtUl9zVFVsM1JVbFFKcmczMHMyRXhxemREajFUbTl1eTRzTHBvVkNteUc5QmlCd9IBrwFBVV95cUxObmtrSlRxSnp4NzlsMGR1OHpEU2UzdU8zaDlLblVEZUcxOVJhRWIxS3lyMFR0dnA1QUFvU1NzVmRiOEZUU3NjakNKb3FFaU94MWppSGxkdGF4cE1ZRGp5UkdHMTNQWk5BMmVtY0VfaGdjNnNfUG96Z3hDMENTVkVFU0pEUFJPWlN1SGVUXy1MX21US2pIUWpiWXIwY0VldmFVS1hRUmZiZjlNTnBPT053?oc=5",
-   "outlet": "Demócrata",
-   "lang": "es",
-   "date": "2026-12-16T15:08Z",
-   "topic": "election"
-  },
-  {
-   "title": "Aprueban Ley de Rentas Justas en CDMX: qué pasará con los contratos de alquiler a partir de ahora",
-   "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQNlNvclk4U2RULTN3VVFJVU9HOG05ZS1FUGFlaFhicDcxakRZbzEwU1VUWXUxWXJBTzMxeGFGTTFNX0pJTF80RFpGbkxnb3MtUVhoZ0F3N0paQVlYWDQxZzBlQ2N4dk1MUzRXUm9CN0RjclplNTYtcVBITGJ0N3hsMndySFdTVzd5NFZhNTRoaVdsZmdHV2NvTFB5alhTU0JkRi1yc2JDWU05RV83R1ZzZXZxN19HNTNkQ015V0g4VS04a1du0gHKAUFVX3lxTE5sWTJCd2JmOXRMTlowYkE2aUFUdFdUWTVrbXVVcUZGS2dsRU85M1VoOTIwejdpSnlMTFM4eGFwUUdQSHRfaGpfRUxJeHB5MzNoT2V2bEphM0JOQ1hUTWVhT2dGenZCSF9fYmZRcmdlVVFhV3lyNXNrZXBQYzdVaXpPTkNrWm9DUUUtZERDT2Jkbkd6Y1N4bi1kMy1fcnBpSHFfendZTFp2N3pNVUo5WTlwYkZyU0ViU0xPTDhoMXFSZWNDdndmbXdER2c?oc=5",
-   "outlet": "Ambito",
-   "lang": "es",
-   "date": "2026-12-16T15:03Z",
-   "topic": "policy"
-  },
-  {
-   "title": "El BOE anuncia hasta 300 euros al mes de ayuda para el alquiler, pero la letra pequeña tiene una trampa: el 60 %",
-   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNQ2NrUVkyZGpjRGNYY3R1eVdFd3ZKa1V3N1VCNFBlR0ZOYVBlY2s2dm9QQUFMUjlPWkpjcXg4Z3JVMFduZEotWFNITVdrZWxobWV3TEdxTGVpTDVwRzY1a3ptWWVIRG1pdXlNVHBDUTlmTFRuRGwzVFlJRWdtTWZKeHNFOUpLd3JyVEF5VmlkeURYQ2xQcFdmanlQYWExYV8yTjRfeFE0MWhKTS1NV002cdIBtgFBVV95cUxPdGUxdDNoN25zTUZnd2F1ZHFpcV9YYUZhRVg3bXZlSmlyVHdWY2phSFJ4MXVJekQxbG5BcDgyM2YwMVVCOWw5dnJSQ1Z1aTZRSkNWVGtPRjc3b0NwRGFQaXRCck5RV1NrOTZyM2FSNVU0WHoyYk55VWFnb09vUmw5RHJYS2FSakRyOHJtS3ZlaWo2VENSMHVpZ2toeFl1eVlEVFJoaVhEU2FSUjVmYjhhWEI0TV81dw?oc=5",
-   "outlet": "Xataka Smart Home",
-   "lang": "es",
-   "date": "2026-12-16T15:01Z",
-   "topic": "policy"
-  },
-  {
-   "title": "Aprueban Ley de Rentas Justas en CDMX; alquiler no podrá subir más que la inflación",
-   "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOMjFET3hVVVVLWlZ0NmtHUTROaWNOZzkxdWRNdk1PaTJkQURBYlhYUG1fRncyNDdhRzFXWUdEUnZwMU1fMXhSSUhvMjYyTlFzUm9JaF9MekNGVE1PRUQybGYwTzBZNEJXZk1PRmVzRURxQTNNdFk0anNMVG5uU1RqY01PeDNnc3ZTZWVYeWctVUVqNFZKb0l0LW9Kd29HbVVrU2Vmc2JuMjM0UWFYLXRnOW9ETkJmSEhoSXBRRVRuNm9Nc0FuT1lj0gHMAUFVX3lxTE9qM2tuQk5mM2dHcldjc2t3eTdBS0dsclRxbDB1Y0VsVDltUjh5YTdPOGdEbHV0bFRaZ1NsbFVNZ2NyekRJZmJYUm5yWm1iRnZOTFAwenRCS0tfaDFhdDAxcW55OTFwcTZpbTJwQWcxV0o3eEZkTGE3YXl0bnZiSnVTclpEdDl4aWlRX3NOa0pPeXNCdy1CNm9VMS1FVUE1X3l4b0ZVbEd2bmppZ0paUmRSZzk2cEJ5bVBMTnk2MW5ocExOOGtyMDZlc05Bbw?oc=5",
-   "outlet": "CódigoQro",
-   "lang": "es",
-   "date": "2026-12-16T14:57Z",
-   "topic": "policy"
-  },
-  {
-   "title": "Ciudad de México aprueba la ley que liga el aumento del alquiler al de la inflación aunque cambie el inquilino del inmueble",
-   "url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxOcDByRllzT3RURk5qa29PSWlPUEZkYnVzTmZCLVJVcGlINjdTa2w3c2pDOTFYSERqQ0VwTXh2ZHZjSngzOHlFeFdqZ0VSUXlLSXBMYVgzVUJPUjVWQW1JUzJaekVyaGw4MnpOS1d0TkpUeUxvMlI5b2htQWlMTGNpd3pwS1RRZzVFejZJU0kzc3VybXFCdnNRSV9LRWJUVmUzMGtnMUpCRnhoZU5sZW9kRi1jcHB2bEFMcmoweV9CYlZEaDlPQm9FMXQ2eTVfZTcxSkxWVnA4QmwtblpaSDh6aVNxYXpHXzBrWG5rbThMLWtTc0k5b3NqaNIBjAJBVV95cUxPMDJ6Nm4yYWZCd2FMMFZhQWtreGlWNzE2TGlBVVpmYXRKZlhzMWJLLU10d0d3eWdxNC1NVEpUN1NMOGRCckthX1FXWi1ZV3ZGdXlPV0d3eGFoSkdSeTJVN0VSNTl3Yk1tNnRjZlRfZVhWNTlhb2o4Uy1nN1pWNjJLU0tLTlFkcTItNjZHaE9VOVlKei1ybG15SkYwQjY0QnpLRVpCaUtaQXljcGV1VGdwVVFIMzl6TGVwZ19HbFJMRnQzSkhoWEJ2NG9HUU9fZ2lIT2dnVVQ0Znl0d1BtTE1keUFsZ2Z2TmRPR1FEeDJoMHdSbVI0bm9GWmJpZURCNk1WX1ZReEJFS1RMNGdK?oc=5",
+   "title": "Ley de Rentas Justas: en qué consiste y todo lo que cambia en los alquileres en Ciudad de México",
+   "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPN3NkVkk0dUhiMGZ6aUdEeUtJSmsxN2xBb2JXM20zS1VHZUl0WkJoZUZNSDEzbjRyR0lCVlhvblo4azl2SzlhVjljQ1F0YlVOZDlZMjd6bG9YRWFnQzU5TUlKVTFyOE5hMjBLQ1A2emVfUzI1emg2T2RGSkpSbUZNdEhPb3N5Q2l0cUxuM1g2czRTSkVHWUcyV1Fib2lSU1NyZXdKWWNQN1hDYVgtUmZHUnhxX3ZOUUUtcTFLYW1XcU4wd1RCVUktenlaUXlXLUd4azdr0gHnAUFVX3lxTFBzdjFwMmhPclZTNThOODVweWhQNnJmM3FsU1MtQ3A3TmFPaGlFTHlFUzBZQWZEZGZTckpLenBwZ0RPNWNMUHlBSUdxMS1HemNDYXJEX0JQekRwSmM0YmczS3Vad0NRLUxjR2ZOTWloRkhuQnVUeE1GenItVnZQdzV2VGdIaGFHYzd3M2g3Q3VoYU1PalNfX1J4cVZYcUtTVzdpUmJnb3hUdUdzOG4tY0pSalFCc25NeFlua3R2cGlHLTNCZXpLLXpXNnFLT0dQSko3ZWVHV2gtQ2ktQjhWVTBEQ1ZwRXRRNA?oc=5",
    "outlet": "EL PAÍS",
    "lang": "es",
-   "date": "2026-12-16T14:49Z",
+   "date": "2026-12-17T00:43Z",
    "topic": "policy"
   },
   {
-   "title": "Canary Islands plan to curb foreign home buyers in doubt after minister admits ban would be ‘discriminatory’",
-   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOczlNM2FhdnBCODk5NV9FeEQ2c3V5RGp2MjZCeWFvd3V3WjA0OUsyV2loT2NNSTBQdV81cHkwdHd0TjhyOFBjMnd0cjZqVEtLaGFqTGJ2X2xUMUNpN1VNbjk5YjNIR1RoS3R5RDhpNWVsRUVIaEZTbzg2TUdrNTQ1Z2VWbFFWY2VtblU4YTJaN3F6RjFFdEtXMGRB?oc=5",
-   "outlet": "Olive Press News Spain",
-   "lang": "en",
-   "date": "2026-12-16T14:38Z",
-   "topic": "other"
-  },
-  {
-   "title": "\"Habrá crecimiento del mercado de alquiler con Ley de Rentas Justas\": Inti Muñoz, titular de la Secretaría de Vivienda en la CDMX",
-   "url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxNMmhSQkFVTW5CTHJWRks4SEtzV0hOT0xtTzZqRURzODQ4S01SQmhUVERGaWxfS3M0S2YwYTlSYVZRLXJCZzJzcFVna1BlVURwZHE3YTRiT2tCbU1lRVN0d2RiZ09jRHZCWDFIZGUtbTBmS00xUnBpTXZLRHhrSC1EZGd4dWtheXlkcEppcldDVlBPUUVoZlA5V2VoWUFsZ2pKTGJ0bGlhbVhSaFdoTmZWWmhUTWItQnBZalJzSWVaeGlUYllOUlY0UjktS0ZfaXJ2SkM1cjJQNjlDY09KOER6YkJXWnpwMGhwRUZnbE0wYS0wNVJiRURRTQ?oc=5",
-   "outlet": "Enfoque Noticias",
+   "title": "Ley de Rentas Justas: qué cambia para inquilinos y propietarios en la Ciudad de México",
+   "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOVGFBbVc1Nmg3Z2VaenhjYzNjYzZZbHZ1QWZHU2daTXFxS2FCcTVMTWY0cnJCczlLN193LU13dmZiWmtCeGJUVW1LOEJEZEI5cmFrS0RyMERYckFFaXcwUG9pbjhkZXA3STJtclo2aC04aUtVVnQyRG5WSUc4MlllOG9JRDN2eDlwSFZYNzBPNldWc0szV24taWZjZjZ2Q21tUUJSYlp2RTVNM2FNcVdWUUZkU3dUdGc?oc=5",
+   "outlet": "WIRED",
    "lang": "es",
-   "date": "2026-12-16T14:33Z",
-   "topic": "policy"
-  },
-  {
-   "title": "'People are exhausted': Over half of Mallorcans consider fleeing the island over soaring rents and overtourism, survey finds",
-   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOZl95bFE2bGozTWNLR1c1aWF0by0zdjdMTzRrYkpldUFqdXU1bkg5dHlDMEFhVEx2Y1RpQTFlWGhwX3FHZ21zdmVrQmxqREZScENnZndNZkpJa3c5LWF6dE9TOXk1eFZmUldDcm4xeVl6VlNTVmJJWUNyX21MNXBUZFBBY2NwUHI4aVhhVFlaVU56NXBXVGxPTnFNaXNITUVvSzBTT19TSVBmOG4tNGVzWTNwaGc?oc=5",
-   "outlet": "Olive Press News Spain",
-   "lang": "en",
-   "date": "2026-12-16T14:30Z",
-   "topic": "rent"
-  },
-  {
-   "title": "Entró en vigor: el casero de una vivienda de alquiler tendrá una bonificación de hasta el 100% si rebaja el precio al inquilino",
-   "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQWUlsMWFtdnBzZFhiQlNHOHlCSmt4U2JDcm5QS0xMMlhkaXUwRlIwWWZlUDgtcEVHaGNNU3F2Q0ZXbDVERjE4MnhrMkJBNjk4VHpNaS00b3d4Vi04NmctbG9DS1A1dTFxSC0xaFJ3SEZxbzhkSlE3UGJiYTJfTDBWMnFCeVZxSTVTOWctM09TcTBvaVVsdGg3a3NVZFNSM1JRTG1LWWpOY2NYTXFpMDRwNUEtTFJzb1BIenZSYTBlZ9IBxAFBVV95cUxPVS1sVk5mN3hfdGJWNjlXdHloSElPQWZ4dmZlNmZyUlgwamxYMkJKMGtCc2l1aFo5UGg2Wk9KaVdCc3pELVF6WFdETUZndW00SHJaeWctazJYNWo3M1BESkdMM1hfWGE4NmZ4WTdJN0xicDZsdlRqby1hVTFweURxNlJzWjJDLUNVeDc4MUJDN3pza1B2RUd4R2xEVzliSnlFMHFnUHB5RndCcDIzc0hEQXFMcDBGVDJmU0wzX1VnQ3lMSndX?oc=5",
-   "outlet": "WATmag",
-   "lang": "es",
-   "date": "2026-12-16T14:02Z",
-   "topic": "rent"
-  },
-  {
-   "title": "BBVA Research calcula que faltarán 934.000 viviendas en España en 2028 pese al repunte de los visados de obra nueva",
-   "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQaWxWS1dzSzIwLVd4a1FEWVJaWnRWcUUxcW8tWEVxM2NzVU9Kck9FNUd4c0pHbEFUMF9BNmRfR1p6VndmcFhUZTluVW4wUTFGWTlzbUM1OVFNX1gtWXBRMk5WUmF1UUhoTmNQdkxRY1NsRGwxS09zQWdkNHItcDRPdTBxMTBaSUZOTzRmM3l6QmJaMjg?oc=5",
-   "outlet": "BilbaoHiria",
-   "lang": "es",
-   "date": "2026-12-16T13:58Z",
-   "topic": "other"
-  },
-  {
-   "title": "Encarecer la vivienda",
-   "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNYl9ObjlOZC1tdW5fejRYRDUwZDNzQzRGRDZqa1N1RDBXZkJtblJQSVpxVmprQzNPazFTSEstaGg3SkY3REVndTJwYnJTX2hKX2FpVE1jc1JOeURhdTQwVjJiVEVzeUFEdWdZTUFqTUJBM0FFcERVdk1ZUFE2ei1IbA?oc=5",
-   "outlet": "El Siglo de Durango",
-   "lang": "es",
-   "date": "2026-12-16T13:37Z",
-   "topic": "other"
-  },
-  {
-   "title": "La Junta detalla las medidas de vivienda y transporte para mejorar la accesibilidad en Extremadura",
-   "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPcHhVdjFGZDc1UGF1eVh4dmtWamliZzZVUVA1T3U5a2FGMjdNUlYtTkR4RW8zM2NvYWZCa1B1cUNzdjc4R2tvV2xub1ZLTFBQWVU1WW9IZ1d6aWNOZFZjN1NEbFc4Y05tdVJfMzBTRTFpR1pxUUtiODNfX3FfZnBONDc3QnMxUzRFd3NNNjlESkpGUmJsYW9NM05fS3MxUVFQSVRuVlRIVXFFNEdyZ2FCOUhTNncxRHZFZHBPbjNpOXZzYnlzYkY4SHlUTmFGVldfM3fSAdcBQVVfeXFMTS1UQ0h2VXpTR1lQTWtnMWE3ODdWUDR2SExXNThtNEJmVjNERzd2YUpQYnhsQjlSLVlaNHFtNi1BbGIxT0c3a193YzgweFJxeEgxR1NyVlRxcHdsbzNOa3BuR1hFOUE2dXc0WWRIa2JUNEJMc2k1MUhNOUxyS25rNTg1QmlyRnNaY2dCOG1DcG5pWXBGZEFLRVhJQUtfQ3JCTnhoekJMYkp5N0pTS3BuSHlyOFU3UmgxdnlwaHJxTWZkM2VHV19XcnF5a2dGOHQ5OTNUMnAxUW8?oc=5",
-   "outlet": "Demócrata",
-   "lang": "es",
-   "date": "2026-12-16T13:34Z",
-   "topic": "other"
-  },
-  {
-   "title": "\"¿Estará tocando techo por fin el precio de las viviendas en España? En octubre se produjo la mayor caída en operaciones de compraventas de los últimos 3 años\"",
-   "url": "https://news.google.com/rss/articles/CBMixgJBVV95cUxPcmFFd1FsZ0pOeFlKV3JKcUF3Qm1ack52VGp5ZmFobGZDQmtEamROTnM0T0JwbzVlb1ExTVA0VW04YzdISHpWeW5ZbkVJSUNBUFdCaWNJODNfRl9oSTdJeXIwcmJmUWlxaVpxWGl3em43U2E0YTVzVzRKMkNaMWFPRkpaV3hqUUlybzEyNXA4YWtrTmtGMjNkbnV1MUFuVlZFTFcxNG5TaTl5eWRaYzdNUlhmMnlwLWtScFJRS29mWmVkQmhzSVNxUnEyblRhcWtTTXJ1Q0FCdkhxZHRiOUphUGJJRWY3RGtfRllKNzJ6amk4ZlpFUGZGOGVxQ1NObU9aRE12ZmtodUJka2hUZ0lNTktQY2MtQ0gzdHR6T0UwbmFfZ1NpRlo5T3dJZlUtUWZtRUZEMFlXTGpBREFWaklJWEpndE1OZ9IBywJBVV95cUxQbDA0eTBNc1Npemd3MlRGUnFpRlMxWU4wVmJET29mcmZab25tVmx1S1M3ZE1CcVM3OVNuc1phVnp5SFZUOEFQTS1WU3BJVVpHc2tXOVZtcTY1TGNJVWJ4SnZMam9QdGlndWluMGoxdGxNTjlOdTRnSUYzUnRzTndMZ1g2Z1dLZWNVcmZldXlTNjNhY3VfcFc0amRMS3NjLWNQSE55a1FWa3RlWTE1Y29RM2JHS2VuUEp3UDNWQkd3bDkzYk82cW1kMGFVdkFzS1JvWmJQZ0ZPLWNtRHVJSGNkYml2aEtQVmlBVUZabS12eG9oTTZvTjJKRDN0RVg5aXJfbml6NTF2MWJsUm1UaUFVdXNXMkxtOUFMOW5UTDlFblJEbm9aVjdBbFZBeE5Nd1RaamFiVlZES003d0F6ZUk0N3pBcWhnSi1zdm1F?oc=5",
-   "outlet": "COPE",
-   "lang": "es",
-   "date": "2026-12-16T13:14Z",
-   "topic": "prices"
-  },
-  {
-   "title": "El Gobierno de Ayuso afirma que la URJC investiga una vivienda adjudicada al entorno de Espinar",
-   "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxObktzN2MyNUlIQVZRdWVkcEdac3BSOGNOZ09fQWh4bXA3eXlfNm04Rm10SHhNbVJUQnhUUkpzUnBSaXFLRy1LQlBvZmhBSDNUdmsyZ2E0RFdJRGk0a05OdFdlTWEwYVJGTzBLU01nbVVvb2NXLUl5ZTJ0eWRxNVZra3gyTk5BTzVjMWx2Q1F1ZlZoSmR0X05meXIyaHhMTDdRMkRZYkE0S19waEcwMHZSbWNKMjRlSmdKdTVpQkdVZGhvUVNub1Yza0NHeEjSAdIBQVVfeXFMTkdOTUh1NXdrVThZdW4wSktwNmRhSEhqNVNINHYxQThvWi16Y0prbVI3WDZTbkdZWXk2cFpWX2NWWHRCcUIyNDlPSTBRbmhGX20wUV9lY25MX05KTU01ZUJNX2t3bnp6QzZiUVNSa1FrT0xNR2ZGMFVOWjdFM0w2WlM5Mko1WThRMkNJUE5kVmlxZzBpVFh6NkhBSDRJdHdVVW1uX0c4d3ZPWm5nTlpKT0dFVm1WLUNpQlVnSDMxS1g1Sl90OVJqZWNxM1F1T1VHeThR?oc=5",
-   "outlet": "Demócrata",
-   "lang": "es",
-   "date": "2026-12-16T12:55Z",
-   "topic": "other"
-  },
-  {
-   "title": "Navarra tratará de mantener el tope al alquiler ante una posible derogación de la Ley de Vivienda estatal",
-   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQV19OTE9vNFh6V0tyZDNrME9OZFM0RVA0SGVoVjM4NTYyMXRmcHBOcDlWUENQX2EzLUVPT2s4Vm9ua3oxaFNqZGgtQS1uWm5XdFRnRVRfSFJ5UVZRLW42MF9ZVUlUVEpYZ1lKT2dDa0hLWVVlb04yM3NRa2VwT2JHcG5VWkFIcHRXcTE3UG5kS1pJQmN1ZWlkb3JJdUhrMy1OTVdRZHdDelRkUdIBrwFBVV95cUxPWS1sdEN2aGRiNWx1VktZQXNxdklLZHFxc3ZjVnI5WW5ST0U5a2lYMmtWTUtla0NFTmV4YmViZFZrUHRncFVqbklqdElYUFZaTzhhOU5UcHdxd3p1WDc3WHJsb0xteVhrNW44bVZ2YWhHWTd3SjJSRDBQSjhSclRJT1BvZU8ybDhFbURhMGg3RjdjLV9iRFdPcE15bTd5d1lUVzZmaUhMZnRySG91Z3lR?oc=5",
-   "outlet": "Noticias de Navarra",
-   "lang": "es",
-   "date": "2026-12-16T12:14Z",
-   "topic": "policy"
-  },
-  {
-   "title": "Best places to live in Spain in 2027: cities for foreigners",
-   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQRkNoMC1kWnBWYVdxVkg4V2dZUWZlN2FjQkVVNHhvMHN1X0JpME1WUUdYamN5czlSd2w0a0oyTnVDa2NrLXc1ZUo4VjNLM3FtS090cnJpZHZ1WTlOeUpuWkdOUVhpN19BWlk0YWY0UE9BWmJlRlJzenY0VTdKOTczN2FZa2Nfc2MycWtvZXpnb3VHTFNBZDFFSjJfYU8xak00T3N30gGoAUFVX3lxTE5nU1JVMGIwVXBCRnNBbXVoUUJPdW81dEtwT25yc3BneGczV1czUnNQdnp4aWhFZmQwRHNpcHdUZEJxN0E5YlNqckVIRFE2eDV5QVhkSDlOVm1qLVh4QmwyOXQ4dVMxVG1vUENFYU1vcW8zRHAwOFJtajhyNldHc0xVZFdmd2Z5Z0o4Ui1abmR3c3NTTG5oRUhQT0ZTV3NmeHVCanZVaDVFMQ?oc=5",
-   "outlet": "Idealista",
-   "lang": "en",
-   "date": "2026-12-16T12:00Z",
-   "topic": "other"
-  },
-  {
-   "title": "La Ley de Rentas amenaza la inversión en vivienda y anticipa amparos",
-   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQOTJtdU5LMVk5c0xHRFgwTW16b3M3cWt0OUtZbmdxZU0zU25pSF91YUpwU19HRXEtd0NZVFJpdUdjUFVtbDhaeE1nSmVHVFBxZ1lDTllsb3dHUEpEd1oySW44NFBrSWhaeWhMQm5qZVE4d1V6aUJ5OTZrdk1oNkpDa0pyY0ZESkpxRHFYd2FoUDdQZUhCMEZkTTlNRGhTQdIBqwFBVV95cUxPY2F4Z05GT1NneVNqanVGTTlJRklZWmNhTnFaRzh0OC14V3hjQlJEVk4xa0FBY1psUnYtWGE1VjhtdWQ5eUI0WGZ4LV8yanoydTFmazA3bHlKVHU2amo1dnBuU3lTOGxwck5ORjNzbHRZN2dYY3hsdHhZOTVFQ202NW1hNklXWGpxdjVJVmJxVm15TnJoX1Y3TEFCZ3ppMmZFZ0JSeXpiNWNibzA?oc=5",
-   "outlet": "Obras",
-   "lang": "es",
-   "date": "2026-12-16T11:50Z",
-   "topic": "policy"
-  },
-  {
-   "title": "FACUA denuncia al portal inmobiliario Rentola por publicidad engañosa en sus anuncios de viviendas en alquiler",
-   "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxOOTJfTmZCRE80UW5GTDVEN2pzTjhvcEtoVXk0c2ZEM0hhYTE0MnBaald6ZzJmcmVfRTRfRXJ1QkVOUkdQWG80OUI4Z0hIZHVDejFIdnpNcEV5UnFubjlYdjMwSGxmRzhvM3h5dTZMakpvYWxkYkZwQXgyTU9zc01VSXJ0c1FLVmRnQlpqM0pBWUZheTlyNU81dWxPaDh5UmNaY044TV9NYnNqanRDYVZ1SjU0OVVkSERQcGhRbGdXdWNwMUxVcnp3LTNfcDdsTERYQTYwSVB4WU01WXRGaWJv?oc=5",
-   "outlet": "FACUA-Consumidores en Acción",
-   "lang": "es",
-   "date": "2026-12-16T11:05Z",
-   "topic": "rent"
-  },
-  {
-   "title": "La Fiscalía investiga las obras en la vivienda donde reside Feijóo tras cuatro años de denuncias vecinales",
-   "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNLXFwZndTOU4xbjctbnhNT3Qzay1hWkp4dUNPSDk5QUVZTEI5OUZHMTZZaWVSQU05UGFUVDJvRTVSRW9wdkJiWVpfa1RucC1yeWRGY0Q3VTlsMl9adk9fN0VqYk5NQmxKTzRod0VtVGpETDdKUlVEb3pEcG5xWjRpbFhxc9IBiAFBVV95cUxNclNLclJIZzdvV2p6R0VPOWRFLVhrTUc1MVlGdFNiR1pXSldhbHFlU1hNYTJKcE85a1BoS0ZVdFlzMEd5WG5jeTRjUnF0Q3l4X0oydE1ZU0VTMm05U3FrLWc0bWVnSF8wRkpVQ1hBYmIxUGE1OXYxWVhJZ01MZ21VcWNIMkVjc0ho?oc=5",
-   "outlet": "Demócrata",
-   "lang": "es",
-   "date": "2026-12-16T10:34Z",
-   "topic": "election"
-  },
-  {
-   "title": "Resultados Elecciones Generales 2026 en Benalup-Casas Viejas | 29N",
-   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNV2N5RXpvVTN2cWY0WlkwOXVRMXlXeWxCMS1pOERKR2xFa29JX053T2RiYkpKVTlDNHhLLUNrVFlVNXcxUm5kTFFXOFlURnF1ZGVTWHhJMEdndERBUzZ4NVR1VHhHWVVGVk5XdFBLejRrSnZmZFMyZV9YWDZVRFdpZG1QQWtmMWliRWp4MWRyWWhZbW90aFdDaEE0R29JYTNqZlNNUEJWdmhXQQ?oc=5",
-   "outlet": "El Norte de Castilla",
-   "lang": "es",
-   "date": "2026-12-16T10:17Z",
-   "topic": "election"
-  },
-  {
-   "title": "Asturias cambia las reglas de la vivienda: alquileres, pisos turísticos, grandes propietarios y multas de hasta 240.000 euros",
-   "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxOOXFHVmtLTVROZjJNemIyUVFfclQ2emVrWVhJVms0RGlaS3duZ0tLU0NsVnIyQ0YyUTQ3UEkyYXNkaXRjWjlrc0E4MW4yUVlZQ0g1Qm91STN2QkxqeFgxek5vTkpQZ3F4VHF2c3lvQjBTZGU5MmhMMUtRUnpPXzlrRGxLN3FYNzV4MjIwNWdPZlU4ckdyZGZieDVYTFRDMTMyX1Y3ZDlvd3NBUXp3UmRZWHpZYXhndjF6WUhXcERhcUE5TjluSEhtNVQwYnNaVTVzNmhOOWZTWUxpS0hpZlA1aTNB?oc=5",
-   "outlet": "Asturias Mundial",
-   "lang": "es",
-   "date": "2026-12-16T09:50Z",
-   "topic": "tourism"
-  },
-  {
-   "title": "What would Spaniards do with a Christmas Lottery win? Buying a home tops young people's wish lists",
-   "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxPbURVel9zdjR3aEttWGVTSEJtNm9lOU1hVmJFU3JHZXVTWExoaklIdFRuSWp4Z0s1Y0FGRnJKWVpHUEJBcHA4SGlKcU9EZWpPVl93YlBrdVJoNklPLXlOLVk2UXFZYWJXcnJ1R1dlVnpINVBkSkN5Rk1PSjlkVUlxeEwzS1BhUm50YjhTN0JuNkd0UGZ5UDI4SHpaakJTaGJGMTcwVllQS1VXMmRSTVlsa2VyUFdhVXBJbFItcUpDRnFIS3RjQUpaZlVlSzVNaTlwMUFrNlhaYWc2dHBFUm9DSzRXT3VQbFgwUFNz0gHwAUFVX3lxTE1JckxWa3lIN2tBUjJzdlRSTHJLS3JBZEZzaHhkR0thT09Dc3VXY2ZWNTVQQnFlUkpTYUQ1RHJWOVRSMHBtVV8zTUR4ZkpVN3FQMWpjMHNTQ1Z1T2lhVEVObmtSOGJUaVRUN29TVFN0Z3JQZ3RVNE5MZHNPbTVINWhydXo5ek13NFItcDlNWFo2ZTcySldYXzFtQkNxNEUybUNKRWR5M3ctVk12TnpOSzJVVW4zaTU2NmMzbGpyZTNyOV96eVhwaTVId2haMUE2ZHpldlZHdjQyajBrak01WGxBaWVsY2RyX1hpbWwxNUpKaw?oc=5",
-   "outlet": "Idealista",
-   "lang": "en",
-   "date": "2026-12-16T09:39Z",
-   "topic": "other"
-  },
-  {
-   "title": "What will happen to rents in Spain in 2027?",
-   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxORjRnSEo1clc3RVZlbExjLVZrWUNYRDljc3dzTWwwMTZOTHUtUHJpWHJ5SWgxa3lTVlBDWGxLdndjcVhUaksyME9qdW9rNTlMVWZzb1VpRmFtSjJQZzgwbmsySWVSVUlGdndCV25DU0ZYWnNnZlRNOWk0QU04cFkwRkl6RVZHbG50M243MVNn?oc=5",
-   "outlet": "The Local Spain",
-   "lang": "en",
-   "date": "2026-12-16T09:25Z",
-   "topic": "rent"
-  },
-  {
-   "title": "Valencia encabeza la subida del precio de la vivienda entre las grandes ciudades españolas",
-   "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOeHc5Tzd5cy1VQUtQSUhQeUdsSHBRc0diNmJFeThYR2JrOHdwdENlQUhJdVFJUjAwb2dZVjRON01kVnhoZXJZVmtvTDZ5Y2kzWm5rckpkRUd1WklVUUkwU2tGUWlFQ29rbkdlT1YzY2wzTWlVZkJLUGxSMERqZWdabHh3d09oOFNHWExYR1JyUzdVS2ZRNWN0U0tCeFA3MnpxMzRmLTRUdG1PamdPM0JFYWM2TXVLekN0cENScjhOQ0FxeDjSAcgBQVVfeXFMUHo3dmEtdWkwRVdsS0liMm16SG9XazFOYkkzbUpjUGpReThtY3lRdENVdWNlbnJVWlFBbzJCNEZqUlI1bGROT293NndQc3NRZTJEVFFsUmJiSXZRSFFvNEZtSWUwekhqV1hpSFVxTGJrODBSVDVoRG1jRjJrX0pWd0lOLTgtSHVCbFhKZVQ1clpoQW1xbll6cDBVdEdOWDlWOWpndllnVmE0U282Q0ZVUXdxZ2VOSXVsQWs3ZHMtUDJ6Tm1PM0RjRm0?oc=5",
-   "outlet": "Las Provincias",
-   "lang": "es",
-   "date": "2026-12-16T09:09Z",
-   "topic": "prices"
-  },
-  {
-   "title": "Decreto de vivienda: ¿puedo pedir la prórroga extraordinaria si mi contrato de alquiler ya va mes a mes por tácita reconducción",
-   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOenA2bWJQeTViU29WUDRlOU1sRjlIeEVqRmI5RzBKRGpQNXE2N2JlSU9oaFQxb25la29fRmswUzdxZmpOVVdaNnVSZnloZWM5a2txTEJ3ZEY1U1lmbFlxMWZYa0tfQlJmUlAwbGh1c0hSWDVnZWtBaXhSWlZ3MEtUdHZYZlhzajdnTVdHWVZvMGZmUFhPdjloc1QwbFdXcVk?oc=5",
-   "outlet": "Hassan KOHEN",
-   "lang": "es",
-   "date": "2026-12-16T08:35Z",
-   "topic": "policy"
-  },
-  {
-   "title": "Las compraventas de viviendas se desploman un 22% en octubre, su mayor caída en tres años",
-   "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxPMGhiOFpQMF9rWHhQSFpOOU85R1ZaWEVGS001WHNOT3dfLVFmVjFINzEzQ25LOFRiWFNKZnVFcWRrUUpnLVE1RzhvTXBmNDNURUI5WDdpLWEzTlJlM2dXZ19BbWY0OTFoUnEzRFF0THdfNWY5dFcxU1F1d09SODNxTlZ5T3ZwbDNGU3pYVDRlMjA3RmdFVGJKVEUtWnJiSDdQMkJlTWs0R0xiN3ZQcTJEcTFLRHIwMnpsOWszX0hvSjNNcjFNU05UaEhfLUYwVVBaLWRJZWdxZjZKNVRKanR4TmhrQjd6Rl9U0gHuAUFVX3lxTFBGd1l5SF9zTGw1WTRqb1pEWjNWVENjWnk5enhxWW1pc082NUk1a0ZoZG8yRl9DZ3JLeGNFekVockFGSU9NMFBuOS1ndElJM1NjWVZJVmgxRVA3MHo2M05VMkdZbHRnUHIxSEJ6OFpZYnJsaUI5aU9GVkNaVEVXQWs1WmxiVG9WTDM0VmFQQ1NPS003bHhSLVotVVR3TXJHRnZ4WGwzRFM1VzdEX0tRM0VvX21FNEJxcUFLb2FDVWF2U0ZHVTZDc0JMNmFkUGdfa0NsUDdQb0k4X3BSd09LclM2RGdEakc0N0pvdHB6ZEE?oc=5",
-   "outlet": "Idealista",
-   "lang": "es",
-   "date": "2026-12-16T08:25Z",
-   "topic": "prices"
-  },
-  {
-   "title": "Ley de Rentas en CDMX: nuevas reglas abren la posibilidad a mayor oferta de Airbnb y otras plataformas",
-   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNUkQxNnE5bVN0alhLa3FVVzlySjJPVWRmdldUdUtZUHhxYWItbG1QUXdNclV3akFJcUp1VHBTY1VwSnU4VHlGLUpoRWFCZzlfdEp0MmhxajFjeGlDMy1EeXZTa0ltdkhUVnNsN0xRcHAzUlROT3dIRzRCblM5SkRhTTVUTjhidFhmaU9MV2VqQ1psdVdxdklTQmdWUDAyaXpoREZVYW9TVEs?oc=5",
-   "outlet": "EL CEO",
-   "lang": "es",
-   "date": "2026-12-16T08:15Z",
+   "date": "2026-12-16T21:05Z",
    "topic": "policy"
   }
  ]
