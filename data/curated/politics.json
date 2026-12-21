@@ -1,6 +1,6 @@
 {
   "_note": "Curated political tracker. Dates are as reported; where outlets disagree the item says so. Update as events occur.",
-  "updated": "2026-12-14",
+  "updated": "2026-12-21",
   "election": {
     "date": "2026-11-29",
     "label": "General election",
@@ -35,7 +35,7 @@
       "_note": "The Objective results page at 99.99% counted. Sumar ran as Frente Amplio (FA). Election-night reports differ slightly: El Debate gave the PP 133 seats and PP+Vox+UPN 187; the final count gives 132 and 186."
     }
   },
-  "headline": "The PP won the 29 Nov election with 132 seats and, with Vox's 52, has a 184-seat majority (176 needed). PP–Vox programme talks are under way, with Feijóo aiming to close a deal before the Cortes sit on 23 Dec; Vox said on 13 Dec there is still 'a long way to go', and no investiture date is set (mid-January is likely). Feijóo has put repeal of the 2023 Housing Law among his first measures and has pledged to scrap tensioned zones and abolish the Housing Ministry. Until then RDL 29/2026 stays in force: the 2% rent-update cap, the eviction moratorium to 2030 and 10% VAT on tourist lets since 1 Dec.",
+  "headline": "The PP won the 29 Nov election with 132 seats and, with Vox's 52, has a 184-seat majority (176 needed). The Cortes sit on 23 Dec, when PP and Vox are expected to share out the Mesas of both chambers; their programme deal is slipping past Christmas, and the PP now expects Feijóo's investiture the week of 11 January. Feijóo has put repeal of the 2023 Housing Law among his first measures, pledges one million homes in four years, and plans to scrap tensioned zones and abolish the Housing Ministry. Until then RDL 29/2026 stays in force: the 2% rent-update cap, the eviction moratorium to 2030 and 10% VAT on tourist lets since 1 Dec.",
   "decrees": [
     {
       "id": "RDL 29/2026 · main housing package",
@@ -280,16 +280,30 @@
       "title": "Vox: talks with PP advancing but 'a long way to go'",
       "detail": "Vox negotiator Ainhoa García said the programme talks are going well but there is 'mucho camino por recorrer'; policy comes first and Vox's role in government later. No investiture date has been set, and housing is one of the areas still to be made concrete.",
       "url": "https://www.moncloa.com/2026/12/13/acuerdo-pp-vox-investidura-feijoo-3486518"
+    },
+    {
+      "date": "2026-12-15",
+      "cat": "market",
+      "title": "BBVA Research: home sales fell 8.3% in 2026, to stabilise in 2027",
+      "detail": "BBVA Research estimates 2026 sales down 8.3% and prices up 11.7%, sees sales stabilising in 2027 and nearing 700,000 in 2028, with prices up 6.2% in 2027 and 3.9% in 2028 to over €2,600/m².",
+      "url": "https://www.bbva.com/es/economia-y-finanzas/bbva-research-la-venta-de-vivienda-se-estabilizara-el-ano-que-viene-y-recuperara-traccion-en-2028/"
+    },
+    {
+      "date": "2026-12-20",
+      "cat": "election",
+      "title": "PP and Vox close in on a deal for the Cortes; programme pact slips, investiture eyed for week of 11 Jan",
+      "detail": "Servimedia reports the Mesa (presiding board) split for Congress and Senate will be settled on 23 Dec, but the programme deal looks increasingly hard to close before Christmas Eve ('better a good deal than a fast one'); the PP expects the investiture the week of 11 January. Feijóo's team plans to approve the legal bases of its housing plan, which pledges one million homes in four years, at the first Council of Ministers.",
+      "url": "https://www.aragondigital.es/articulo/espana/pp-vox-ultiman-pacto-cortes-mientras-demora-acuerdo-programatico/202612201319151029580.html"
     }
   ],
   "upcoming": [
     {
       "date": "2026-12-23",
-      "title": "New Congress and Senate constituted (10:00); PP–Vox programme deal targeted by then"
+      "title": "New Congress and Senate constituted (10:00); PP–Vox Mesa deal expected, programme deal may slip"
     },
     {
-      "date": "2027-01-15",
-      "title": "Feijóo investiture vote (PP aims for mid-January; no date set yet)"
+      "date": "2027-01-11",
+      "title": "Feijóo investiture expected the week of 11 Jan (PP estimate; no date set)"
     }
   ],
   "polls": {

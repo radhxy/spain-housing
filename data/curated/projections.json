@@ -146,6 +146,14 @@
       "value": 6.2,
       "url": "https://www.elindependiente.com/economia/2026/12/03/bbva-research-avisa-a-feijoo-el-precio-de-la-vivienda-subira-otro-62-el-proximo-ano/",
       "note": "Situación España, Dec 2026; also +3.9% for 2028. A 2026 figure (11.7%) appears only in an idealista headline we could not open, so it is not entered."
+    },
+    {
+      "source": "BBVA Research",
+      "published": "2026-12-15",
+      "year": 2026,
+      "value": 11.7,
+      "url": "https://www.bbva.com/es/economia-y-finanzas/bbva-research-la-venta-de-vivienda-se-estabilizara-el-ano-que-viene-y-recuperara-traccion-en-2028/",
+      "note": "Year-end estimate; same release keeps 2027 at +6.2% and gives +3.9% for 2028."
     }
   ],
   "sales_forecasts": [
@@ -180,6 +188,14 @@
       "year": 2027,
       "value": -4.4,
       "url": "https://www.caixabank.com/es/actualidad/noticias/mercado-inmobiliario-espana-previsiones-2027"
+    },
+    {
+      "source": "BBVA Research",
+      "published": "2026-12-15",
+      "year": 2026,
+      "value": -8.3,
+      "url": "https://www.bbva.com/es/economia-y-finanzas/bbva-research-la-venta-de-vivienda-se-estabilizara-el-ano-que-viene-y-recuperara-traccion-en-2028/",
+      "note": "Estimate; sales to stabilise in 2027 and near 700,000 in 2028."
     }
   ],
   "scenarios": {
