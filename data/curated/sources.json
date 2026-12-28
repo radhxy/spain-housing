@@ -243,7 +243,7 @@
   },
   {
     "name": "Other published housing forecasts",
-    "publisher": "Valmesa, Dils Lucas Fox, Forcadell / Univ. Barcelona",
+    "publisher": "Valmesa, Dils Lucas Fox, Forcadell / Univ. Barcelona, Fotocasa, pisos.com, UCI",
     "kind": "Forecast",
     "metrics": "Price and sales outlook",
     "geo": "National",
@@ -287,7 +287,7 @@
   },
   {
     "name": "General election results, 29 Nov 2026",
-    "publisher": "The Objective (Ministry of the Interior provisional count)",
+    "publisher": "The Objective (Ministry of the Interior provisional count); El Independiente (overseas vote)",
     "kind": "Political",
     "metrics": "Congress seats, vote share and turnout by party (99.99% counted)",
     "geo": "National",
@@ -298,13 +298,46 @@
   },
   {
     "name": "Government-formation coverage (PP–Vox talks)",
-    "publisher": "Qué!, Moncloa.com, Servimedia (Aragón Digital)",
+    "publisher": "Qué!, Moncloa.com, Servimedia (Aragón Digital), Vozpópuli, El Diario de Madrid, Revista Perfiles",
     "kind": "Political",
     "metrics": "Coalition negotiations, investiture timing",
     "geo": "National",
     "freq": "Ad hoc",
     "access": "Manual",
     "url": "https://www.que.es/2026/12/06/pacto-pp-vox-antes-23-d/",
+    "used": "curated"
+  },
+  {
+    "name": "Regional rent-cap responses",
+    "publisher": "Mundiario",
+    "kind": "Political",
+    "metrics": "How regions plan to keep rent caps if the Housing Law is repealed",
+    "geo": "Regions",
+    "freq": "Ad hoc",
+    "access": "Manual",
+    "url": "https://www.mundiario.com/economia/batalla-alquileres-enfrenta-pp-vox-cuatro-comunidades-autonomas/20261226144558460708.html",
+    "used": "curated"
+  },
+  {
+    "name": "Housing Law repeal timing",
+    "publisher": "Qué!",
+    "kind": "Political",
+    "metrics": "Expected timing and effects of repeal",
+    "geo": "National",
+    "freq": "Ad hoc",
+    "access": "Manual",
+    "url": "https://www.que.es/2026/12/21/derogacion-ley-vivienda-2023/",
+    "used": "curated"
+  },
+  {
+    "name": "Tenants' union campaigns",
+    "publisher": "Sindicalismo.org",
+    "kind": "Political",
+    "metrics": "Tenants' union mobilisations",
+    "geo": "National",
+    "freq": "Ad hoc",
+    "access": "Manual",
+    "url": "https://sindicalismo.org/2026/12/17/nos-quedamos-sindicatos-inquilinas-defensa-derechos-huelga-general-vivienda-11n/",
     "used": "curated"
   },
   {

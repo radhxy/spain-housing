@@ -1,6 +1,6 @@
 {
   "_note": "Curated political tracker. Dates are as reported; where outlets disagree the item says so. Update as events occur.",
-  "updated": "2026-12-21",
+  "updated": "2026-12-28",
   "election": {
     "date": "2026-11-29",
     "label": "General election",
@@ -11,7 +11,7 @@
       "turnout": 79.52,
       "seats": {
         "PP": 132,
-        "PSOE": 116,
+        "PSOE": 117,
         "Vox": 52,
         "ERC": 11,
         "Frente Amplio": 10,
@@ -19,7 +19,7 @@
         "Junts": 5,
         "Adelante Andalucía": 4,
         "Compromís": 3,
-        "BNG": 3,
+        "BNG": 2,
         "PNV": 3,
         "CC": 2,
         "UPN": 2
@@ -32,28 +32,29 @@
       },
       "headline_num": "184",
       "headline_label": "seats for PP + Vox<br>on 29 Nov (176 = majority)",
-      "_note": "The Objective results page at 99.99% counted. Sumar ran as Frente Amplio (FA). Election-night reports differ slightly: El Debate gave the PP 133 seats and PP+Vox+UPN 187; the final count gives 132 and 186."
+      "_note": "Seats after the general count: the overseas (CERA) vote moved the last A Coruña seat from the BNG to the PSOE on 4 Dec (PSOE 117, BNG 2). Shares and turnout are still the provisional count at 99.99% from The Objective, without overseas votes. Sumar ran as Frente Amplio (FA). Election-night reports differed slightly: El Debate gave the PP 133 seats and PP+Vox+UPN 187; the final count gives 132 and 186.",
+      "seats_source": "https://www.elindependiente.com/espana/2026/12/04/el-psoe-gana-un-escano-a-costa-del-bng-por-el-recuento-del-voto-cera/"
     }
   },
-  "headline": "The PP won the 29 Nov election with 132 seats and, with Vox's 52, has a 184-seat majority (176 needed). The Cortes sit on 23 Dec, when PP and Vox are expected to share out the Mesas of both chambers; their programme deal is slipping past Christmas, and the PP now expects Feijóo's investiture the week of 11 January. Feijóo has put repeal of the 2023 Housing Law among his first measures, pledges one million homes in four years, and plans to scrap tensioned zones and abolish the Housing Ministry. Until then RDL 29/2026 stays in force: the 2% rent-update cap, the eviction moratorium to 2030 and 10% VAT on tourist lets since 1 Dec.",
+  "headline": "PP and Vox took control of the new Congress on 23 Dec, electing Cayetana Álvarez de Toledo (PP) as its president with 186 votes, but they still have no programme deal. The King is consulting the parties on 28–29 Dec. The PP wants Feijóo's investiture on 11–12 January; Vox won't commit to a date and hasn't decided whether to join the government. The PP plans to approve the legal bases of its housing plan (one million homes in four years) at its first Council of Ministers, and to repeal the 2023 Housing Law. Until parliament votes, RDL 29/2026 stays in force: the 2% rent-update cap, lease extensions of up to two years on request, the eviction moratorium to 2030 and 10% VAT on tourist lets.",
   "decrees": [
     {
       "id": "RDL 29/2026 · main housing package",
       "status": "Ratified 12 Nov · in force",
       "level": "good",
-      "summary": "Ratified 35–34 (PSOE, Sumar, PNV, ERC, Bildu, Podemos for; PP, Vox, Junts against). It caps annual rent updates at 2% to end-2027, suspends evictions of vulnerable households to 2030, adds rules on seasonal and room rentals, and puts 10% VAT on tourist lets from 1 Dec. The incoming PP–Vox majority has pledged to repeal the government's housing decrees, so it may not last."
+      "summary": "Ratified 35–34 (PSOE, Sumar, PNV, ERC, Bildu, Podemos for; PP, Vox, Junts against). It caps annual rent updates at 2% to end-2027, lets tenants who are up to date with rent ask for yearly extensions of up to two years on leases whose mandatory term ends before 31 Dec 2028 (final provision 5), suspends evictions of vulnerable households to 2030, adds rules on seasonal and room rentals, and puts 10% VAT on tourist lets from 1 Dec. PP and Vox have pledged to repeal it, so it may not last."
     },
     {
-      "id": "RDL 28/2026 · lease extensions",
+      "id": "RDL 28/2026 · automatic lease renewals",
       "status": "Rejected 12 Nov · lapsed",
       "level": "crit",
-      "summary": "It got only 34 votes after PNV voted no. Automatic lease extensions and the move to open-ended contracts are gone. Tenants who asked for an extension while it was in force face legal uncertainty."
+      "summary": "It got only 34 votes after PNV voted no. It would have renewed leases automatically for successive five-year terms (seven for company landlords) unless the landlord paid compensation. The separate extension of up to two years at the tenant's request is in RDL 29/2026 and remains in force."
     },
     {
       "id": "Ley 12/2023 · Housing Law",
       "status": "In force · repeal pledged",
       "level": "warn",
-      "summary": "Allows rent caps in tensioned zones (Catalonia first; others vary by region). The PP, which won the 29 Nov election and has a majority with Vox, has pledged to repeal it and scrap tensioned zones and the rent index."
+      "summary": "Allows rent caps in tensioned zones (Catalonia first; other regions vary). The PP, which has a majority with Vox, has pledged to repeal it and scrap tensioned zones and the rent index. That needs a new law; no date is set, and housing lawyer Alejandra Jacinto does not expect it before February or March."
     }
   ],
   "timeline": [
@@ -173,7 +174,7 @@
       "date": "2026-11-12",
       "cat": "parliament",
       "title": "RDL 29/2026 ratified 35–34; RDL 28/2026 rejected",
-      "detail": "PNV was decisive after Junts voted no. The 2% rent-update cap, eviction moratorium and tourist-let VAT are now law, and automatic lease extensions lapse.",
+      "detail": "PNV was decisive after Junts voted no. The 2% rent-update cap, tenant-requested extensions of up to two years, eviction moratorium and tourist-let VAT are now law. RDL 28's automatic successive renewals lapse.",
       "url": "https://www.idealista.com/news/inmobiliario/vivienda/2026/11/12/923779-la-diputacion-permanente-convalida-el-decreto-de-vivienda-y-rechaza-el-de"
     },
     {
@@ -226,6 +227,13 @@
       "url": "https://www.que.es/2026/11/21/sindicato-inquilinas-elecciones-29n/"
     },
     {
+      "date": "2026-11-24",
+      "cat": "market",
+      "title": "Fotocasa: prices and rents both +8% in 2027",
+      "detail": "Fotocasa expects second-hand asking prices to end 2026 about 11% up, near €3,160/m², then rise about 8% in 2027. It sees rents up about 8% too, with sales easing from over 660,000 to just over 600,000.",
+      "url": "https://www.infobae.com/espana/agencias/2026/11/24/fotocasa-preve-precios-aun-al-alza-para-2027-menos-oferta-de-alquiler-y-un-menor-credito/"
+    },
+    {
       "date": "2026-11-26",
       "cat": "election",
       "title": "Closing pledges: one million homes vs 'national priority'",
@@ -261,6 +269,20 @@
       "url": "https://www.elindependiente.com/economia/2026/12/03/bbva-research-avisa-a-feijoo-el-precio-de-la-vivienda-subira-otro-62-el-proximo-ano/"
     },
     {
+      "date": "2026-12-03",
+      "cat": "market",
+      "title": "pisos.com: prices +7%, rents +4% in 2027",
+      "detail": "The portal expects prices to end 2026 up 11% and rents up 6.8%. It forecasts 663,045 sales in 2027, down 3.8%, after 689,236 in 2026.",
+      "url": "https://www.elespanol.com/sociedad/20261224/ferran-font-experto-vivienda-precios-venta-subiran-alquileres/1003744482483_0.html"
+    },
+    {
+      "date": "2026-12-04",
+      "cat": "election",
+      "title": "Overseas vote moves one seat from BNG to PSOE",
+      "detail": "Counting the votes of Spaniards abroad gave the PSOE the last seat in A Coruña. It now has 117 seats and the BNG 2. PP (132) and Vox (52) are unchanged, so their majority is not affected.",
+      "url": "https://www.elindependiente.com/espana/2026/12/04/el-psoe-gana-un-escano-a-costa-del-bng-por-el-recuento-del-voto-cera/"
+    },
+    {
       "date": "2026-12-06",
       "cat": "election",
       "title": "PP and Vox aim for a programme deal before 23 Dec; investiture likely mid-January",
@@ -289,21 +311,56 @@
       "url": "https://www.bbva.com/es/economia-y-finanzas/bbva-research-la-venta-de-vivienda-se-estabilizara-el-ano-que-viene-y-recuperara-traccion-en-2028/"
     },
     {
+      "date": "2026-12-17",
+      "cat": "protest",
+      "title": "Tenants' unions launch 'Nos quedamos' campaign against repeal",
+      "detail": "The confederation of tenants' unions will defend lease extensions, rent-update limits and eviction protections, with advice desks in neighbourhoods and open meetings in January.",
+      "url": "https://sindicalismo.org/2026/12/17/nos-quedamos-sindicatos-inquilinas-defensa-derechos-huelga-general-vivienda-11n/"
+    },
+    {
       "date": "2026-12-20",
       "cat": "election",
       "title": "PP and Vox close in on a deal for the Cortes; programme pact slips, investiture eyed for week of 11 Jan",
       "detail": "Servimedia reports the Mesa (presiding board) split for Congress and Senate will be settled on 23 Dec, but the programme deal looks increasingly hard to close before Christmas Eve ('better a good deal than a fast one'); the PP expects the investiture the week of 11 January. Feijóo's team plans to approve the legal bases of its housing plan, which pledges one million homes in four years, at the first Council of Ministers.",
       "url": "https://www.aragondigital.es/articulo/espana/pp-vox-ultiman-pacto-cortes-mientras-demora-acuerdo-programatico/202612201319151029580.html"
+    },
+    {
+      "date": "2026-12-23",
+      "cat": "parliament",
+      "title": "New Cortes sit; PP and Vox control the Congress Mesa",
+      "detail": "Cayetana Álvarez de Toledo (PP) was elected president of Congress with 186 votes to Francina Armengol's 157; Vox's Pepa Millán is first vice-president. PP and Vox hold five of the nine Mesa seats, which control the parliamentary agenda. Pedro Rollán (PP) presides over the Senate.",
+      "url": "https://revistaperfiles.com/sociedad/constitucion-cortes-2026-alvarez-toledo-rollan/"
+    },
+    {
+      "date": "2026-12-26",
+      "cat": "law",
+      "title": "Four regions look for ways to keep rent caps if the Housing Law goes",
+      "detail": "Navarra says it will use its self-government powers, Asturias is willing to go to the Constitutional Court, and Catalonia and the Basque Country are studying alternatives. The obstacle is a 2022 Constitutional Court ruling that partly struck down Catalonia's earlier caps because the state sets the basis of contract law.",
+      "url": "https://www.mundiario.com/economia/batalla-alquileres-enfrenta-pp-vox-cuatro-comunidades-autonomas/20261226144558460708.html"
+    },
+    {
+      "date": "2026-12-27",
+      "cat": "election",
+      "title": "Vox refuses to set a date for a deal with the PP",
+      "detail": "Vox sources say 'giving a date is impossible', think a deal before mid-January very unlikely and suggest an investiture in the week of 18 January. They put the odds of Vox joining the government at 50–50.",
+      "url": "https://www.eldiariodemadrid.es/politica/vox-frena-prisas-pp-acuerdo-gobierno-investidura-feijoo/20261227100946150288.html"
+    },
+    {
+      "date": "2026-12-28",
+      "cat": "election",
+      "title": "King opens investiture consultations; PP puts housing on first cabinet's agenda",
+      "detail": "Vozpópuli reports the first Council of Ministers, expected mid-January, should approve the legal bases of the PP housing plan: a new Land Law, repeal of the Housing Law, an end to tensioned zones, and tax incentives in place of rent controls. Felipe VI meets the parties on 28–29 Dec.",
+      "url": "https://www.vozpopuli.com/espana/politica/genova-estrenara-el-primer-consejo-de-ministros-en-enero-con-ceuta-y-la-vivienda-como-prioridades.html"
     }
   ],
   "upcoming": [
     {
-      "date": "2026-12-23",
-      "title": "New Congress and Senate constituted (10:00); PP–Vox Mesa deal expected, programme deal may slip"
+      "date": "2026-12-29",
+      "title": "King's consultations end with Vox, PSOE and PP; he then names a candidate for prime minister"
     },
     {
       "date": "2027-01-11",
-      "title": "Feijóo investiture expected the week of 11 Jan (PP estimate; no date set)"
+      "title": "PP's target for the Feijóo investiture debate (11–12 Jan); Vox suggests the week of 18 Jan, no date set"
     }
   ],
   "polls": {

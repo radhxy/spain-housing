@@ -140,6 +140,22 @@
       "note": "Range 5.7–7.4%; plotted at the midpoint."
     },
     {
+      "source": "Fotocasa",
+      "published": "2026-11-24",
+      "year": 2026,
+      "value": 11.0,
+      "url": "https://www.infobae.com/espana/agencias/2026/11/24/fotocasa-preve-precios-aun-al-alza-para-2027-menos-oferta-de-alquiler-y-un-menor-credito/",
+      "note": "Second-hand asking prices, not the INE index."
+    },
+    {
+      "source": "Fotocasa",
+      "published": "2026-11-24",
+      "year": 2027,
+      "value": 8.0,
+      "url": "https://www.infobae.com/espana/agencias/2026/11/24/fotocasa-preve-precios-aun-al-alza-para-2027-menos-oferta-de-alquiler-y-un-menor-credito/",
+      "note": "'About 8%'; second-hand asking prices, not the INE index."
+    },
+    {
       "source": "BBVA Research",
       "published": "2026-12-03",
       "year": 2027,
@@ -148,12 +164,34 @@
       "note": "Situación España, Dec 2026; also +3.9% for 2028. A 2026 figure (11.7%) appears only in an idealista headline we could not open, so it is not entered."
     },
     {
+      "source": "pisos.com",
+      "published": "2026-12-03",
+      "year": 2026,
+      "value": 11.0,
+      "url": "https://www.elespanol.com/sociedad/20261224/ferran-font-experto-vivienda-precios-venta-subiran-alquileres/1003744482483_0.html"
+    },
+    {
+      "source": "pisos.com",
+      "published": "2026-12-03",
+      "year": 2027,
+      "value": 7.0,
+      "url": "https://www.elespanol.com/sociedad/20261224/ferran-font-experto-vivienda-precios-venta-subiran-alquileres/1003744482483_0.html"
+    },
+    {
       "source": "BBVA Research",
       "published": "2026-12-15",
       "year": 2026,
       "value": 11.7,
       "url": "https://www.bbva.com/es/economia-y-finanzas/bbva-research-la-venta-de-vivienda-se-estabilizara-el-ano-que-viene-y-recuperara-traccion-en-2028/",
       "note": "Year-end estimate; same release keeps 2027 at +6.2% and gives +3.9% for 2028."
+    },
+    {
+      "source": "UCI",
+      "published": "2026-12-17",
+      "year": 2027,
+      "value": 0.44,
+      "url": "https://www.navarrainformacion.es/2026/12/17/las-10-tendencias-que-marcaran-el-mercado-inmobiliario-en-2027/",
+      "note": "Average expectation of estate agents in UCI's barometer survey, not a model forecast; far below every other source."
     }
   ],
   "sales_forecasts": [
@@ -190,12 +228,33 @@
       "url": "https://www.caixabank.com/es/actualidad/noticias/mercado-inmobiliario-espana-previsiones-2027"
     },
     {
+      "source": "pisos.com",
+      "published": "2026-12-03",
+      "year": 2026,
+      "value": -3.5,
+      "url": "https://www.elespanol.com/sociedad/20261224/ferran-font-experto-vivienda-precios-venta-subiran-alquileres/1003744482483_0.html"
+    },
+    {
+      "source": "pisos.com",
+      "published": "2026-12-03",
+      "year": 2027,
+      "value": -3.8,
+      "url": "https://www.elespanol.com/sociedad/20261224/ferran-font-experto-vivienda-precios-venta-subiran-alquileres/1003744482483_0.html"
+    },
+    {
       "source": "BBVA Research",
       "published": "2026-12-15",
       "year": 2026,
       "value": -8.3,
       "url": "https://www.bbva.com/es/economia-y-finanzas/bbva-research-la-venta-de-vivienda-se-estabilizara-el-ano-que-viene-y-recuperara-traccion-en-2028/",
       "note": "Estimate; sales to stabilise in 2027 and near 700,000 in 2028."
+    },
+    {
+      "source": "UCI",
+      "published": "2026-12-17",
+      "year": 2027,
+      "value": -4.21,
+      "url": "https://www.navarrainformacion.es/2026/12/17/las-10-tendencias-que-marcaran-el-mercado-inmobiliario-en-2027/"
     }
   ],
   "scenarios": {
@@ -236,7 +295,7 @@
           "2028": -1.0
         },
         "sales_adj": -2,
-        "rationale": "Now very unlikely: PSOE won 116 seats and the left bloc cannot reach 176 without the PP or Vox. RDL 29/2026, ratified on 12 Nov, stays and regulation goes further: a state housing company, public housing above 6% of stock, the 2% rent-update cap to end-2027. Signed-contract rents are held down, but long-term rental supply keeps shifting to seasonal and for-sale use. Investor demand cools and price growth eases slightly."
+        "rationale": "Now very unlikely: PSOE won 117 seats and the left bloc cannot reach 176 without the PP or Vox. RDL 29/2026, ratified on 12 Nov, stays and regulation goes further: a state housing company, public housing above 6% of stock, the 2% rent-update cap to end-2027. Signed-contract rents are held down, but long-term rental supply keeps shifting to seasonal and for-sale use. Investor demand cools and price growth eases slightly."
       },
       {
         "id": "hung",
@@ -251,7 +310,7 @@
           "2028": 0.0
         },
         "sales_adj": -5,
-        "rationale": "The right has a majority, but PP and Vox still have to agree coalition terms and ministries (Vox wants 'power ministries' such as Interior). If talks stall past the investiture deadlines, months of caretaker government leave the decrees in place but in legal limbo; uncertainty delays purchases and development starts, and sales fall further."
+        "rationale": "PP and Vox voted together to take the Congress Mesa on 23 Dec, and Abascal says there will be a government, but they have no programme deal, no investiture date and no decision on whether Vox joins. If talks stall past the investiture deadlines, months of caretaker government leave the decrees in place but in legal limbo; uncertainty delays purchases and development starts, and sales fall further."
       }
     ],
     "macro": {
